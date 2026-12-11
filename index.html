@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vincenzo Scotti — Postdoctoral researcher, KIT</title>
+  <meta name="description" content="Vincenzo Scotti is a postdoctoral researcher at the Karlsruhe Institute of Technology working on self-adaptive systems, software engineering and AI, natural language processing and deep learning.">
+  <meta name="author" content="Vincenzo Scotti">
+  <meta property="og:title" content="Vincenzo Scotti — Postdoctoral researcher, KIT">
+  <meta property="og:description" content="Self-adaptive systems, software engineering and AI, natural language processing, deep learning.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/portrait.webp">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/seal.svg" type="image/svg+xml">
+  <script>(function(){var q=new URLSearchParams(location.search),p=q.get("palette"),s=p;if(p){try{localStorage.setItem("palette",p)}catch(e){}q.delete("palette");history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:"")+location.hash)}try{s=s||localStorage.getItem("palette")}catch(e){}if(s==="eva")document.documentElement.dataset.palette="eva"})()</script>
+  <script>try{if(sessionStorage.getItem("kinetic")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("k-in");sessionStorage.removeItem("kinetic")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<!-- LAYOUT-TOP:START -->
+<!-- Shared ink filter: roughens drawn outlines (never applied to text) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<div class="kinetic" aria-hidden="true"><div class="kinetic-panel"></div></div>
+<canvas class="scroll-lines" aria-hidden="true"></canvas>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="index.html"><span class="seal" aria-hidden="true">VS</span>Vincenzo Scotti</a>
+    <div class="nav-end">
+    <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+        <span class="visually-hidden">Menu</span>
+        <svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><path d="M2 3 H28 M2 11 H28 M2 19 H28" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="palette-toggle" type="button" aria-label="Switch to colour (EVA-01)" title="Switch to colour (EVA-01)">
+      <span class="flip" aria-hidden="true">
+        <svg class="face-colour" viewBox="0 0 32 32">
+          <path d="M16 4 A12 12 0 0 0 16 28 Z" fill="#5d2e8c"/>
+          <path d="M16 4 A12 12 0 0 1 28 16 L16 16 Z" fill="#7fcf3a"/>
+          <path d="M28 16 A12 12 0 0 1 16 28 L16 16 Z" fill="#f08a1c"/>
+          <circle class="k" cx="16" cy="16" r="12"/>
+        </svg>
+        <svg class="face-bw" viewBox="0 0 32 32">
+          <path d="M16 4 A12 12 0 0 0 16 28 Z" fill="#111"/>
+          <path d="M16 4 A12 12 0 0 1 16 28 Z" fill="#fff"/>
+          <circle class="k" cx="16" cy="16" r="12"/>
+        </svg>
+      </span>
+    </button>
+    </div>
+  </div>
+</header>
+<!-- LAYOUT-TOP:END -->
+
+<main id="main">
+
+  <!-- ===================================================== HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1 id="hero-title" class="hero-name" data-text="Vincenzo Scotti">Vincenzo Scotti</h1>
+        <p class="hero-role">Postdoctoral researcher,<br>Karlsruhe Institute of Technology</p>
+        <p class="lead">I study autonomous, intelligent software.</p>
+        <div class="hero-actions">
+          <a class="btn btn--ink inked drop" href="publications.html">Read my publications</a>
+          <a class="btn inked" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <svg class="hero-art" viewBox="0 0 600 530" role="img" aria-labelledby="art-title">
+          <title id="art-title">Black-and-white ink drawing of an arched window with louvred shutters. Outside, the Gran Sasso mountains and the castle of Rocca Calascio stand beside a Japanese pagoda, with a torii gate in a lake and a ringed planet in a screentone sky. On the sill: a coffee cup, a stack of books with a manga volume and a twenty-sided die.</title>
+          <defs>
+  <pattern id="tone-light" width="6" height="6" patternUnits="userSpaceOnUse"><circle class="dot1" cx="3" cy="3" r="0.85"/></pattern>
+  <pattern id="tone-mid" width="5" height="5" patternUnits="userSpaceOnUse"><circle class="dot2" cx="2.5" cy="2.5" r="1.25"/></pattern>
+  <pattern id="tone-dark" width="4.5" height="4.5" patternUnits="userSpaceOnUse"><circle class="dot3" cx="2.25" cy="2.25" r="1.6"/>
+  </pattern>
+  <pattern id="tone-red" width="4.5" height="4.5" patternUnits="userSpaceOnUse"><circle class="dotred" cx="2.25" cy="2.25" r="1.55"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+  <mask id="sky-fade"><rect x="0" y="20" width="600" height="250" fill="url(#fade)"/></mask>
+  <clipPath id="window-view"><path d="M88 490 V214 A212 174 0 0 1 512 214 V490 Z"/></clipPath>
+</defs>
+<g clip-path="url(#window-view)">
+<rect class="t1 fill-in" style="--d:.45" x="80" y="20" width="440" height="250" mask="url(#sky-fade)"/>
+<g style="--d:0.7">
+<g transform="rotate(-18 190 118)">
+<path pathLength="1" class="k" d="M134 118 A56 12 0 0 1 246 118"/>
+<path class="pap" d="M162 118 A28 28 0 1 1 218 118 A28 28 0 1 1 162 118 Z"/>
+<path pathLength="1" class="k" d="M162 118 A28 28 0 1 1 218 118 A28 28 0 1 1 162 118 Z"/>
+<path class="t3 fill-in" d="M190 90 A28 28 0 0 1 190 146 A16 28 0 0 0 190 90 Z"/>
+<path pathLength="1" class="k" d="M134 118 A56 12 0 0 0 246 118" style="stroke-width:6"/>
+<path pathLength="1" class="w" d="M138 118 A52 10 0 0 0 242 118"/>
+</g>
+<path class="blk fill-in" d="M362 83 L363.98 90.02 L371 92 L363.98 93.98 L362 101 L360.02 93.98 L353 92 L360.02 90.02 Z"/>
+<path class="blk fill-in" d="M262 60 L263.32 64.68 L268 66 L263.32 67.32 L262 72 L260.68 67.32 L256 66 L260.68 64.68 Z"/>
+<path class="blk fill-in" d="M440 132 L441.32 136.68 L446 138 L441.32 139.32 L440 144 L438.68 139.32 L434 138 L438.68 136.68 Z"/>
+<path class="blk fill-in" d="M130 191 L131.1 194.9 L135 196 L131.1 197.1 L130 201 L128.9 197.1 L125 196 L128.9 194.9 Z"/>
+<path class="blk fill-in" d="M300 116 L300.88 119.12 L304 120 L300.88 120.88 L300 124 L299.12 120.88 L296 120 L299.12 119.12 Z"/>
+</g>
+<g style="--d:0.9">
+<path class="blk fill-in" d="M330 192 q-8 -18 14 -22 q4 -16 24 -12 q12 -14 30 -4 q20 -4 22 14 q14 4 8 18 Z"/>
+<path pathLength="1" class="k2" d="M330 192 q-8 -18 14 -22 q4 -16 24 -12 q12 -14 30 -4 q20 -4 22 14 q14 4 8 18 Z"/>
+<path pathLength="1" class="w" d="M348 182 q4 -9 11 -5 q5 5 -2 7 M380 178 q6 -11 15 -5 q5 6 -4 9 M404 186 q4 -7 9 -3"/>
+<path pathLength="1" class="k2" d="M296 198 H456"/>
+<path pathLength="1" class="k2" d="M236 150 q6 -6 12 0 q6 -6 12 0 M270 168 q4 -4 8 0 q4 -4 8 0"/>
+</g>
+<g style="--d:0.4">
+<path class="pap" d="M80 336 L130 300 L165 306 L200 262 L222 246 L240 228 L252 236 L264 222 L282 246 L300 240 L330 276 L372 292 L420 284 L470 300 L520 296 L520 430 L80 430 Z"/>
+<path class="t1 fill-in" d="M372 292 L420 284 L470 300 L520 296 L520 340 L372 340 Z"/>
+<path class="t2 fill-in" d="M264 222 L282 246 L300 240 L330 276 L372 292 L330 306 L292 292 L274 256 Z"/>
+<path class="t2 fill-in" d="M240 228 L252 236 L246 262 L234 256 Z"/>
+<path class="t1 fill-in" d="M222 246 L230 280 L196 300 L200 262 Z"/>
+<path pathLength="1" class="k" d="M80 336 L130 300 L165 306 L200 262 L222 246 L240 228 L252 236 L264 222 L282 246 L300 240 L330 276 L372 292 L420 284 L470 300 L520 296"/>
+<path pathLength="1" class="k2" d="M232 240 l8 14 M246 238 l4 16 M262 232 l6 18 M210 258 l4 10 M292 248 l4 12"/>
+</g>
+<g style="--d:0.9">
+<path class="pap" d="M150 368 V332 h3 v-4 h4 v4 h4 v-4 h3 V368 Z"/>
+<path pathLength="1" class="k2" d="M150 368 V332 h3 v-4 h4 v4 h4 v-4 h3 V368 Z"/>
+<path class="pap" d="M206 368 V330 h3 v-4 h4 v4 h4 v-4 h3 V368 Z"/>
+<path pathLength="1" class="k2" d="M206 368 V330 h3 v-4 h4 v4 h4 v-4 h3 V368 Z"/>
+<path class="pap" d="M172 366 V308 h5 v6 h5 v-6 h6 v6 h5 v-6 h5 V366 Z"/>
+<path pathLength="1" class="k" d="M172 366 V308 h5 v6 h5 v-6 h6 v6 h5 v-6 h5 V366 Z"/>
+<path class="t2 fill-in" d="M188 316 h10 V366 h-10 Z"/>
+<path class="blk fill-in" d="M181 353 v-9 a3.5 3.5 0 0 1 7 0 v9 Z M183 320 h3 v9 h-3 Z M154 340 h3 v6 h-3 Z M210 338 h3 v6 h-3 Z"/>
+<path pathLength="1" class="k2" d="M164 340 h8 M198 338 h8"/>
+<path class="pap" d="M240 388 V358 h22 V388 Z"/>
+<path pathLength="1" class="k2" d="M240 388 V358 h22 V388 Z"/>
+<path class="blk fill-in" d="M240 358 Q251 343 262 358 Z"/>
+<path pathLength="1" class="w" d="M244 356 Q251 349 258 356"/>
+<path pathLength="1" class="k2" d="M251 346 v-8"/>
+<path class="blk fill-in" d="M248 360 h3 v6 h-3 Z"/>
+<path class="pap" d="M80 400 Q140 350 190 352 Q240 354 300 412 L300 496 L80 496 Z"/>
+<path pathLength="1" class="k" d="M80 400 Q140 350 190 352 Q240 354 300 412 L300 496 L80 496 Z"/>
+<path class="t1 fill-in" d="M238 362 Q272 380 300 412 L300 496 L258 496 Q272 430 238 362 Z"/>
+<path class="pap" d="M100 410 v-8 h12 v8 Z"/>
+<path pathLength="1" class="k2" d="M100 410 v-8 h12 v8 Z"/>
+<path class="blk fill-in" d="M98 402 L106 396 L114 402 Z"/>
+<path class="blk fill-in" d="M104 405 h3 v3 h-3 Z"/>
+<path class="pap" d="M116 400 v-8 h12 v8 Z"/>
+<path pathLength="1" class="k2" d="M116 400 v-8 h12 v8 Z"/>
+<path class="blk fill-in" d="M114 392 L122 386 L130 392 Z"/>
+<path class="blk fill-in" d="M120 395 h3 v3 h-3 Z"/>
+<path class="pap" d="M132 394 v-8 h12 v8 Z"/>
+<path pathLength="1" class="k2" d="M132 394 v-8 h12 v8 Z"/>
+<path class="blk fill-in" d="M130 386 L138 380 L146 386 Z"/>
+<path class="blk fill-in" d="M136 389 h3 v3 h-3 Z"/>
+<path class="pap" d="M262 402 v-8 h12 v8 Z"/>
+<path pathLength="1" class="k2" d="M262 402 v-8 h12 v8 Z"/>
+<path class="blk fill-in" d="M260 394 L268 388 L276 394 Z"/>
+<path class="blk fill-in" d="M266 397 h3 v3 h-3 Z"/>
+<path class="pap" d="M276 410 v-8 h12 v8 Z"/>
+<path pathLength="1" class="k2" d="M276 410 v-8 h12 v8 Z"/>
+<path class="blk fill-in" d="M274 402 L282 396 L290 402 Z"/>
+<path class="blk fill-in" d="M280 405 h3 v3 h-3 Z"/>
+</g>
+<g style="--d:1.05">
+<path class="pap" d="M318 372 Q392 304 470 318 Q496 324 520 340 L520 496 L318 496 Z"/>
+<path pathLength="1" class="k" d="M318 372 Q392 304 470 318 Q496 324 520 340 L520 496 L318 496 Z"/>
+<path class="t1 fill-in" d="M318 372 Q342 352 366 336 L366 496 L318 496 Z"/>
+<path class="pap" d="M412 318 V302 H448 V318"/>
+<path pathLength="1" class="k2" d="M412 318 V302 H448 V318"/>
+<path class="blk fill-in" d="M427.5 306 h5 v10 h-5 Z"/>
+<path class="blk fill-in" d="M394 304 Q400 300 406 298 L454 298 Q460 300 466 304 L459 305.5 L401 305.5 Z"/>
+<path pathLength="1" class="k2" d="M394 304 Q400 300 406 298 L454 298 Q460 300 466 304 L459 305.5 L401 305.5 Z"/>
+<path pathLength="1" class="w" d="M406 301 L454 301"/>
+<path class="pap" d="M416 298 V284 H444 V298"/>
+<path pathLength="1" class="k2" d="M416 298 V284 H444 V298"/>
+<path class="blk fill-in" d="M427.5 288 h5 v8 h-5 Z"/>
+<path class="blk fill-in" d="M398 286 Q404 282 410 280 L450 280 Q456 282 462 286 L455 287.5 L405 287.5 Z"/>
+<path pathLength="1" class="k2" d="M398 286 Q404 282 410 280 L450 280 Q456 282 462 286 L455 287.5 L405 287.5 Z"/>
+<path pathLength="1" class="w" d="M410 283 L450 283"/>
+<path class="pap" d="M419 280 V267 H441 V280"/>
+<path pathLength="1" class="k2" d="M419 280 V267 H441 V280"/>
+<path class="blk fill-in" d="M427.5 271 h5 v7 h-5 Z"/>
+<path class="blk fill-in" d="M402 269 Q408 265 414 263 L446 263 Q452 265 458 269 L451 270.5 L409 270.5 Z"/>
+<path pathLength="1" class="k2" d="M402 269 Q408 265 414 263 L446 263 Q452 265 458 269 L451 270.5 L409 270.5 Z"/>
+<path pathLength="1" class="w" d="M414 266 L446 266"/>
+<path class="pap" d="M422 263 V251 H438 V263"/>
+<path pathLength="1" class="k2" d="M422 263 V251 H438 V263"/>
+<path class="blk fill-in" d="M427.5 255 h5 v6 h-5 Z"/>
+<path class="blk fill-in" d="M406 253 Q412 249 418 247 L442 247 Q448 249 454 253 L447 254.5 L413 254.5 Z"/>
+<path pathLength="1" class="k2" d="M406 253 Q412 249 418 247 L442 247 Q448 249 454 253 L447 254.5 L413 254.5 Z"/>
+<path pathLength="1" class="w" d="M418 250 L442 250"/>
+<path class="pap" d="M424 247 V236 H436 V247"/>
+<path pathLength="1" class="k2" d="M424 247 V236 H436 V247"/>
+<path class="blk fill-in" d="M427.5 240 h5 v5 h-5 Z"/>
+<path class="blk fill-in" d="M410 238 Q416 234 422 232 L438 232 Q444 234 450 238 L443 239.5 L417 239.5 Z"/>
+<path pathLength="1" class="k2" d="M410 238 Q416 234 422 232 L438 232 Q444 234 450 238 L443 239.5 L417 239.5 Z"/>
+<path pathLength="1" class="w" d="M422 235 L438 235"/>
+<path pathLength="1" class="k" d="M430 232 V206 M425 222 h10 M426 215 h8 M427 209 h6"/>
+</g>
+<g style="--d:1.2">
+<path class="pap" d="M80 434 Q300 424 520 434 V500 H80 Z"/>
+<path pathLength="1" class="k" d="M80 434 Q300 424 520 434 V500 H80 Z"/>
+<path class="t2 fill-in" d="M318 440 Q420 433 520 440 L520 452 Q420 446 318 452 Z"/>
+<path class="t1 fill-in" d="M80 440 Q190 432 300 438 L300 448 Q190 444 80 450 Z"/>
+<path pathLength="1" class="k2" d="M112 462 h40 M196 470 h60 M408 462 h50 M420 478 h40 M150 484 h30 M276 484 h30 M472 470 h30"/>
+<path pathLength="1" class="g" d="M100 474 h30 M220 480 h26 M440 486 h40"/>
+</g>
+<g style="--d:1.4">
+<path class="blk torii fill-in" d="M300 402 Q340 393 380 402 L382 395 Q340 384 298 395 Z"/>
+<path pathLength="1" class="k2" d="M300 402 Q340 393 380 402 L382 395 Q340 384 298 395 Z"/>
+<path pathLength="1" class="w" d="M306 397.5 Q340 390 374 397.5"/>
+<path class="blk torii fill-in" d="M315 403 h7 v67 h-7 Z"/>
+<path pathLength="1" class="k2" d="M315 403 h7 v67 h-7 Z"/>
+<path class="blk torii fill-in" d="M358 403 h7 v67 h-7 Z"/>
+<path pathLength="1" class="k2" d="M358 403 h7 v67 h-7 Z"/>
+<path class="blk torii fill-in" d="M306 414 H374 V420 H306 Z M337 401 h6 v13 h-6 Z"/>
+<path pathLength="1" class="k2" d="M306 414 H374 V420 H306 Z M337 401 h6 v13 h-6 Z"/>
+<path pathLength="1" class="w" d="M318.5 410 V466 M361.5 410 V466"/>
+<path pathLength="1" class="g" d="M318 476 q3 4 0 8 q-3 4 0 8 M362 476 q3 4 0 8 q-3 4 0 8 M306 488 h68"/>
+</g>
+<g style="--d:1.25">
+<path pathLength="1" class="k" d="M520 64 Q478 72 456 96 Q438 114 404 118 M470 86 Q480 104 496 110" style="stroke-width:5"/>
+<path class="blk fill-in" d="M412 120 q-10 -10 2 -18 q4 -12 18 -8 q10 -8 20 2 q12 0 10 12 q6 10 -6 14 q-20 6 -44 -2 Z"/>
+<path pathLength="1" class="k2" d="M412 120 q-10 -10 2 -18 q4 -12 18 -8 q10 -8 20 2 q12 0 10 12 q6 10 -6 14 q-20 6 -44 -2 Z"/>
+<path class="blk fill-in" d="M480 112 q-8 -10 4 -16 q6 -10 18 -4 q10 0 10 10 q4 10 -8 12 q-14 4 -24 -2 Z"/>
+<path pathLength="1" class="k2" d="M480 112 q-8 -10 4 -16 q6 -10 18 -4 q10 0 10 10 q4 10 -8 12 q-14 4 -24 -2 Z"/>
+<path class="blk fill-in" d="M452 84 q-6 -10 6 -14 q8 -10 20 -2 q10 2 6 12 q-4 8 -16 8 q-10 0 -16 -4 Z"/>
+<path pathLength="1" class="k2" d="M452 84 q-6 -10 6 -14 q8 -10 20 -2 q10 2 6 12 q-4 8 -16 8 q-10 0 -16 -4 Z"/>
+<path pathLength="1" class="w" d="M420 112 l8 -6 M432 114 l8 -7 M446 110 l7 -6 M488 104 l6 -5 M498 108 l6 -5 M462 80 l6 -5 M472 82 l6 -5"/>
+</g>
+</g>
+<g style="--d:0">
+<path class="blk fill-in" d="M70 490 V210 A230 190 0 0 1 530 210 V490 H512 V214 A212 174 0 0 0 88 214 V490 Z"/>
+<path pathLength="1" class="k" d="M70 490 V210 A230 190 0 0 1 530 210 V490"/>
+<path pathLength="1" class="k" d="M88 490 V214 A212 174 0 0 1 512 214 V490"/>
+<path pathLength="1" class="w" d="M79 490 V212 A221 182 0 0 1 521 212 V490"/>
+<path class="pap" d="M286 20 L314 20 L318 46 L282 46 Z"/>
+<path pathLength="1" class="k" d="M286 20 L314 20 L318 46 L282 46 Z"/>
+<path pathLength="1" class="k2" d="M292 28 H308"/>
+</g>
+<g style="--d:0.15">
+<path class="blk fill-in" d="M12 222 H62 V490 H12 Z"/>
+<path pathLength="1" class="k" d="M12 222 H62 V490 H12 Z"/>
+<path pathLength="1" class="w" d="M18 228 H56 V484 H18 Z"/>
+<path pathLength="1" class="w" d="M22 240 L52 245 M22 252 L52 257 M22 264 L52 269 M22 276 L52 281 M22 288 L52 293 M22 300 L52 305 M22 312 L52 317 M22 324 L52 329 M22 336 L52 341 M22 348 L52 353 M22 360 L52 365 M22 372 L52 377 M22 384 L52 389 M22 396 L52 401 M22 408 L52 413 M22 420 L52 425 M22 432 L52 437 M22 444 L52 449 M22 456 L52 461 M22 468 L52 473"/>
+<path class="blk fill-in" d="M538 222 H588 V490 H538 Z"/>
+<path pathLength="1" class="k" d="M538 222 H588 V490 H538 Z"/>
+<path pathLength="1" class="w" d="M544 228 H582 V484 H544 Z"/>
+<path pathLength="1" class="w" d="M548 240 L578 245 M548 252 L578 257 M548 264 L578 269 M548 276 L578 281 M548 288 L578 293 M548 300 L578 305 M548 312 L578 317 M548 324 L578 329 M548 336 L578 341 M548 348 L578 353 M548 360 L578 365 M548 372 L578 377 M548 384 L578 389 M548 396 L578 401 M548 408 L578 413 M548 420 L578 425 M548 432 L578 437 M548 444 L578 449 M548 456 L578 461 M548 468 L578 473"/>
+</g>
+<g style="--d:0.35">
+<path class="blk fill-in" d="M24 490 H576 V508 H24 Z"/>
+<path pathLength="1" class="k" d="M24 490 H576 V508 H24 Z"/>
+<path pathLength="1" class="w" d="M30 494.5 H570"/>
+<path class="t2 fill-in" d="M30 508 H572 L566 522 H36 Z"/>
+</g>
+<g style="--d:1.5">
+<path class="pap" d="M86 488 A38 6 0 1 1 162 488 A38 6 0 1 1 86 488 Z"/>
+<path pathLength="1" class="k" d="M86 488 A38 6 0 1 1 162 488 A38 6 0 1 1 86 488 Z"/>
+<path class="t2 fill-in" d="M96 490 A28 3 0 0 0 152 490 L150 492 A26 3 0 0 1 98 492 Z"/>
+<path class="pap" d="M98 446 H150 Q150 482 124 486 Q98 482 98 446 Z"/>
+<path pathLength="1" class="k" d="M98 446 H150 Q150 482 124 486 Q98 482 98 446 Z"/>
+<path class="t2 fill-in" d="M136 448 H150 Q150 480 126 486 Q142 474 136 448 Z"/>
+<path class="blk fill-in" d="M100 447 A24 3.5 0 0 0 148 447 A24 3.5 0 0 0 100 447 Z"/>
+<path pathLength="1" class="k" d="M150 456 q16 0 14 13 q-2 11 -16 9" style="stroke-width:4"/>
+<path pathLength="1" class="k2" d="M104 462 q20 6 42 0"/>
+</g>
+<g style="--d:1.85">
+<path pathLength="1" class="k2" d="M114 438 q-9 -10 0 -20 q9 -10 0 -20 M130 440 q-9 -10 0 -18 q9 -10 0 -18"/>
+</g>
+<g style="--d:1.6">
+<path class="blk fill-in" d="M388 470 H516 V490 H388 Z"/>
+<path pathLength="1" class="k" d="M388 470 H516 V490 H388 Z"/>
+<path pathLength="1" class="w" d="M400 474 V486 M496 475 h12 M496 480 h12 M496 485 h12 M410 480 h70"/>
+<path class="pap" d="M398 452 H506 V470 H398 Z"/>
+<path pathLength="1" class="k" d="M398 452 H506 V470 H398 Z"/>
+<path class="blk fill-in" d="M412 452 h8 V470 h-8 Z M488 452 h6 V470 h-6 Z"/>
+<path class="t2 fill-in" d="M408 436 H492 V452 H408 Z"/>
+<path pathLength="1" class="k" d="M408 436 H492 V452 H408 Z"/>
+<path class="pap" d="M428 439 h40 v10 h-40 Z"/>
+<path pathLength="1" class="k2" d="M428 439 h40 v10 h-40 Z"/>
+</g>
+<g style="--d:1.75">
+<g id="d20">
+<path class="pap" d="M449 404 L465 413 L465 429 L449 438 L433 429 L433 413 Z"/>
+<path class="d20-dots" d="M449 404 L465 413 L465 429 L449 438 L433 429 L433 413 Z"/>
+<path pathLength="1" class="k" d="M449 404 L465 413 L465 429 L449 438 L433 429 L433 413 Z"/>
+<path class="blk d20-face fill-in" d="M449 413 L459 427 L439 427 Z"/>
+<path pathLength="1" class="k2" d="M449 413 L449 404 M449 413 L465 413 M449 413 L433 413 M459 427 L465 413 M459 427 L465 429 M459 427 L449 438 M439 427 L433 413 M439 427 L433 429 M439 427 L449 438"/>
+</g>
+</g>
+        </svg>
+        <span class="seal" aria-hidden="true">VS</span>
+        <button class="d20-hit" type="button" aria-label="Roll the twenty-sided die" title="Roll the d20"></button>
+        <div class="d20-burst" aria-hidden="true">
+          <svg viewBox="0 0 100 100"><path d="M50 2 L60 26 L84 10 L76 37 L98 44 L78 58 L94 80 L66 74 L62 98 L48 78 L30 96 L30 72 L4 78 L20 56 L2 40 L26 34 L14 10 L40 24 Z"/></svg>
+          <span class="d20-num"></span>
+        </div>
+        <p class="visually-hidden" aria-live="polite" id="d20-result"></p>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================================================== ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="about-title">About me</h2></div>
+      <div class="about-grid">
+        <figure class="portrait inked drop">
+          <div class="dots">
+            <img src="assets/img/portrait.webp" width="900" height="900" alt="Black-and-white portrait of Vincenzo Scotti looking over his shoulder, in a dark jacket and white shirt.">
+          </div>
+        </figure>
+        <div>
+          
+          <p>I am a postdoctoral researcher at the Institute of Information Security and Dependability (KASTEL) of the Karlsruhe Institute of Technology. My research is about <strong>self-adaptive systems</strong>, the meeting point of <strong>software engineering and AI</strong>, <strong>natural language processing</strong> and <strong>deep learning</strong>, with a focus on AI-driven adaptation and runtime decision making.</p>
+          <p>Before KIT, I spent ten years at Politecnico di Milano: bachelor's, master's, a Ph.D. in Information Technology (with honours, 2023) on empathetic conversational agents for mental healthcare, and a first postdoc on large language models for technical assistance. I have worked with text, speech, images, video and tabular data.</p>
+          <p>I also teach and supervise students in programming, machine learning, NLP and software engineering.</p>
+          <ul class="facts">
+            <li><b>Now</b><span>Postdoc at KASTEL, KIT, Karlsruhe (Germany)</span></li>
+            <li><b>Born</b><span>1995, Chieti, Abruzzo (Italy)</span></li>
+            <li><b>Ph.D.</b><span>Politecnico di Milano, 2023, <em>cum laude</em></span></li>
+            <li><b>Languages</b><span>Italian (native), English</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== RESEARCH -->
+  <section id="research" aria-labelledby="research-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="research-title">Research interests</h2></div>
+      <div class="manga-page inked drop">
+        <article class="panel panel-a inked">
+          <div class="focus-lines" aria-hidden="true"></div>
+          <svg class="panel-icon ico" viewBox="0 0 140 140" aria-hidden="true"><circle class="blk" cx="70" cy="70" r="66"/><circle class="pap" cx="70" cy="70" r="58"/><path class="k" d="M25.6 58.1 A46 46 0 0 1 108.6 44.9" style="stroke-width:11"/><path class="k" d="M114.4 81.9 A46 46 0 0 1 31.4 95.1" style="stroke-width:11"/><path class="blk" d="M114.4 56.3 L116.8 40.2 L100.5 47.8 Z"/><path class="blk" d="M25.6 83.7 L23.2 99.8 L39.5 92.2 Z"/><path class="blk" d="M92 65.3 L99.8 66.4 L99.8 73.6 L92 74.7 L89.9 80.6 L95.1 86.4 L90.5 91.9 L83.9 87.7 L78.4 90.9 L78.7 98.7 L71.7 100 L69.2 92.5 L63 91.4 L58.2 97.6 L52 94 L54.9 86.7 L50.9 81.9 L43.2 83.5 L40.8 76.9 L47.7 73.1 L47.7 66.9 L40.8 63.1 L43.2 56.5 L50.9 58.1 L54.9 53.3 L52 46 L58.2 42.4 L63 48.6 L69.2 47.5 L71.7 40 L78.7 41.3 L78.4 49.1 L83.9 52.3 L90.5 48.1 L95.1 53.6 L89.9 59.4 Z"/><circle class="w" cx="70" cy="70" r="16" style="stroke-width:2"/><circle class="pap" cx="70" cy="70" r="8.5"/><circle class="k" cx="70" cy="70" r="8.5" style="stroke-width:2.4"/></svg>
+          <div class="panel-body">
+            <h3><a class="topic-link" href="publications.html?topic=sas">Self-adaptive systems</a></h3>
+            <p>Software that watches itself and its environment, then decides how to change while it runs. I work on AI-driven adaptation and runtime decision making: feedback loops with learning components, uncertainty, trustworthiness, security and antifragility.</p>
+            <ul class="tags"><li>Feedback loops</li><li>Runtime decisions</li><li>Uncertainty</li><li>Trustworthiness</li><li>Antifragility</li></ul>
+            <span class="topic-cue letter" aria-hidden="true">See the papers</span>
+          </div>
+        </article>
+
+        <article class="panel panel-se inked" aria-labelledby="se-title">
+          <h3 class="narration" id="se-title" aria-label="Software engineering and AI">SE&amp;AI</h3>
+          <div class="half">
+            <svg class="panel-icon-sm ico" viewBox="0 0 64 64" aria-hidden="true"><path class="pap" d="M13 4 H40 L52 16 V60 H13 Z"/><path class="k" d="M13 4 H40 L52 16 V60 H13 Z"/><path class="blk" d="M40 4 L52 16 H40 Z"/><path class="k" d="M40 4 V16 H52" style="stroke-width:2.4"/><path class="k" d="M24 29 L17 38 L24 47 M41 29 L48 38 L41 47"/><path class="blk" d="M34.5 26 L38.5 26 L30.5 51 L26.5 51 Z"/></svg>
+            <h4 class="abbr">AI4SE</h4>
+            <h3><a class="topic-link" href="publications.html?topic=ai4se">AI for software engineering</a></h3>
+            <p>Large language models as collaborators across the development life cycle: requirements, component diagrams, end-to-end testing, program repair and knowledge management.</p>
+            <span class="topic-cue letter" aria-hidden="true">See the papers</span>
+          </div>
+          <svg class="gutter" viewBox="0 0 32 100" preserveAspectRatio="none" aria-hidden="true"><path d="M20 -2 L30 -2 L12 102 L2 102 Z"/></svg>
+          <div class="half">
+            <svg class="panel-icon-sm ico" viewBox="0 0 64 64" aria-hidden="true"><path class="blk" d="M32 3 L57 11 V30 C57 47 45 57 32 61 C19 57 7 47 7 30 V11 Z"/><path class="w" d="M32 9 L51 15 V30 C51 43 42 51 32 55 C22 51 13 43 13 30 V15 Z"/><circle class="pap" cx="23" cy="21" r="4.5"/><circle class="pap" cx="23" cy="37" r="4.5"/><circle class="pap" cx="42" cy="29" r="4.5"/><path class="w" d="M27 22 L38 28 M27 36 L38 30" style="stroke-width:2.4"/></svg>
+            <h4 class="abbr">SE4AI</h4>
+            <h3><a class="topic-link" href="publications.html?topic=se4ai">Software engineering for AI</a></h3>
+            <p>Making AI components dependable parts of real systems: explainability, toxicity and jailbreak testing, verified behaviour and tamed, scripted interactions with LLMs.</p>
+            <span class="topic-cue letter" aria-hidden="true">See the papers</span>
+          </div>
+        </article>
+
+        <article class="panel panel-nlp inked">
+          <svg class="panel-icon-sm ico" viewBox="0 0 64 64" aria-hidden="true"><path class="blk" d="M6 8 H58 V44 H28 L14 57 V44 H6 Z"/><path class="w" d="M18 26 v0 M24 19 v14 M30 14 v24 M36 21 v10 M42 17 v18 M48 25 v2" style="stroke-width:3"/></svg>
+          <div>
+          <h3><a class="topic-link" href="publications.html?topic=nlp">Natural language processing</a></h3>
+          <p>Language and speech, from my Ph.D. on empathetic conversational agents for mental-health support to today's large language models: analysis, generation, information extraction and evaluation.</p>
+            <span class="topic-cue letter" aria-hidden="true">See the papers</span>
+          </div>
+        </article>
+
+        <article class="panel panel-dl inked">
+          <svg class="panel-icon-sm ico" viewBox="0 0 64 64" aria-hidden="true"><path class="k2" d="M12 14 L32 22 L52 14 M12 14 L32 42 L52 14 M12 32 L32 22 L52 32 M12 32 L32 42 L52 32 M12 50 L32 22 L52 50 M12 50 L32 42 L52 50"/><circle class="blk" cx="12" cy="14" r="5"/><circle class="blk" cx="12" cy="32" r="5"/><circle class="blk" cx="12" cy="50" r="5"/><circle class="pap" cx="32" cy="22" r="5"/><circle class="k" cx="32" cy="22" r="5"/><circle class="pap" cx="32" cy="42" r="5"/><circle class="k" cx="32" cy="42" r="5"/><circle class="blk" cx="52" cy="14" r="5"/><circle class="blk" cx="52" cy="32" r="5"/><circle class="blk" cx="52" cy="50" r="5"/></svg>
+          <div>
+          <h3><a class="topic-link" href="publications.html?topic=dl">Deep learning</a></h3>
+          <p>The methods underneath: transformers, parameter-efficient fine-tuning, reinforcement learning and uncertainty quantification, on text, speech, images, video and tabular data.</p>
+            <span class="topic-cue letter" aria-hidden="true">See the papers</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== PATH -->
+  <section id="path" aria-labelledby="path-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="path-title">Path so far</h2></div>
+      <div class="two-col">
+        <div>
+          <h3 class="col-title">Positions</h3>
+          <ol class="timeline">
+            <li class="now"><span class="when">2025 – now</span><h4>Postdoctoral researcher</h4><p>Karlsruhe Institute of Technology, KASTEL</p></li>
+            <li><span class="when">2023 – 2024</span><h4>Postdoctoral researcher</h4><p>Politecnico di Milano</p></li>
+            <li><span class="when">2023</span><h4>Research fellow</h4><p>Politecnico di Milano</p></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="col-title">Education</h3>
+          <ol class="timeline">
+            <li><span class="when">2019 – 2023</span><h4>Ph.D. in Information Technology</h4><p>Politecnico di Milano, <em>cum laude</em>. Thesis: <a href="http://hdl.handle.net/10589/202713">Generative Empathetic Data-Driven Conversational Agents for Mental Healthcare</a></p></li>
+            <li><span class="when">2016 – 2019</span><h4>M.Sc. Computer Science and Engineering</h4><p>Politecnico di Milano, 110/110. Thesis: SFERAnet, automatic generation of football highlights</p></li>
+            <li><span class="when">2013 – 2016</span><h4>B.Sc. Engineering of Computer Systems</h4><p>Politecnico di Milano</p></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== RECENT PUBLICATIONS -->
+  <section id="recent" aria-labelledby="recent-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="recent-title">Recent papers</h2></div>
+<!-- RECENT:START -->
+<ol class="pub-list">
+<li class="pub" data-cat="journal" data-topics="ai4se">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/S10664-026-10921-4" rel="noopener">Large language models in model-driven engineering: a systematic mapping study</a></p>
+  <p class="pub-authors">Weixing Zhang, Bowen Jiang, Yuhong Fu, Haowei Cheng, Maximilian Hummel, <strong class="me">Vincenzo Scotti</strong>, Nathan Hagel, Jialong Li, Georg Grossmann, Markus Stumptner, Regina Hebig, Daniel Strüber, and Anne Koziolek</p>
+  <p class="pub-venue">Empir. Softw. Eng., 2027</p>
+</li>
+<li class="pub" data-cat="journal" data-topics="nlp">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1016/j.autcon.2026.107335" rel="noopener">LLM-based processing of design inspection reports for measuring building design quality</a></p>
+  <p class="pub-authors">Hamada Elshaboury, Fulvio Re Cecconi, <strong class="me">Vincenzo Scotti</strong>, Luciano Baresi, and Enrico De Angelis</p>
+  <p class="pub-venue">Automation in Construction, 2027</p>
+</li>
+<li class="pub" data-cat="journal" data-topics="ai4se">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3788879" rel="noopener">A Research Roadmap for Augmenting Software Engineering Processes and Software Products with Generative AI</a></p>
+  <p class="pub-authors">Domenico Amalfitano, Andreas Metzger, Marco Autili, Tommaso Fulcini, Tobias Hey, Jan Keim, Patrizio Pelliccione, <strong class="me">Vincenzo Scotti</strong>, Anne Koziolek, Raffaela Mirandola, and Andreas Vogelsang</p>
+  <p class="pub-venue">ACM Trans. Softw. Eng. Methodol., 2026</p>
+</li>
+<li class="pub" data-cat="journal" data-topics="se4ai">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3832776" rel="noopener">A Road Map for Tamed Interactions with Large Language Models</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Jan Keim, Tobias Hey, Andreas Metzger, Anne Koziolek, and Raffaela Mirandola</p>
+  <p class="pub-venue">ACM Trans. Softw. Eng. Methodol., 2026</p>
+</li>
+<li class="pub" data-cat="journal" data-topics="sas">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3846384" rel="noopener">Uncertainty Interaction in Software-Intensive Systems: A Community Roadmap</a></p>
+  <p class="pub-authors">Javier Cámara, Raffaela Mirandola, Kenji Tei, Nelly Bencomo, Matteo Camilli, Nicolás Cardozo, Ivana Dusparic, Fuyuki Ishikawa, Anne Koziolek, Livia Lestingi, Jialong Li, Marin Litoiu, Gabriel A. Moreno, Alessandro Vittorio Papadopoulos, Diego Perez-Palacin, Danilo Pianini, Ralf Reussner, Genaína Rodrigues, Patrizia Scandurra, <strong class="me">Vincenzo Scotti</strong>, Gabriel Tamura, Christos Tsigkanos, Karthik Vaidhyanathan, Gricel Vázquez, and Norha Villegas</p>
+  <p class="pub-venue">ACM Transactions on Autonomous and Adaptive Systems, 2026</p>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.4230/LIPIcs.ESEM.2026.88" rel="noopener">Local LLMs for End-To-End Testing in Practice: Lessons from a Smart City Web Application</a></p>
+  <p class="pub-authors">Fabio Moretti, Simone Ronzoni, Patrizia Scandurra, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026), 2026</p>
+</li>
+</ol>
+<!-- RECENT:END -->
+      <p style="margin-top:2.4rem"><a class="btn btn--ink inked drop" href="publications.html">See all publications</a></p>
+    </div>
+  </section>
+
+  <!-- ===================================================== SERVICE -->
+  <section id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="service-title">Research community</h2></div>
+      <ul class="plain-list">
+        <li><span class="when">2026</span><p>Program committee, <strong>SESoS 2027</strong>, IEEE/ACM Workshop on Software Engineering for Systems-of-Systems and Software Ecosystems (co-located with ICSE 2027)</p></li>
+        <li><span class="when">2026</span><p>Program committee, <strong>RSSR 2026</strong>, Workshop on Resilience for Safe, Secure and Responsible Systems (co-located with ASE 2026)</p></li>
+        <li><span class="when">2026</span><p>Program committee, <strong>ECML PKDD 2026</strong></p></li>
+        <li><span class="when">2021 – 2026</span><p>Journal reviewer: <strong>IEEE TSE</strong>, <strong>ACM TOSEM</strong>, <strong>Journal of Systems and Software</strong>, <strong>Information and Software Technology</strong>, <strong>Technology and Disability</strong></p></li>
+        <li><span class="when">2024 – 2025</span><p>Conference reviewer: <strong>ECML PKDD 2025</strong>; sub-reviewer, <strong>CIKM 2024</strong></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================================================== CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="postcard inked drop">
+        <div>
+          <h2 id="contact-title">Write to me</h2>
+          <p>Email is the quickest way to reach me. I'm glad to hear from students looking for a thesis on self-adaptive systems, LLMs or AI for software engineering, and from researchers who want to collaborate.</p>
+          <p class="muted">Saluti da Karlsruhe.</p>
+        </div>
+        <div class="divider" aria-hidden="true"></div>
+        <div>
+          <div class="stamp-row"><span class="seal" aria-hidden="true">VS</span></div>
+          <ul class="address-lines">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="k" d="M3 6 H21 V18 H3 Z M3 6 L12 13 L21 6"/></svg><a href="mailto:vincenzo.scotti@kit.edu">vincenzo.scotti@kit.edu</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="k" d="M12 21 C6 14 5 11 5 9 A7 7 0 0 1 19 9 C19 11 18 14 12 21 Z"/><circle class="k" cx="12" cy="9" r="2.5"/></svg><span>KIT, Building 50.34, room 027<br>Am Fasanengarten 5, 76131 Karlsruhe, Germany</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="k" d="M4 9 L12 4 L20 9 L12 14 Z M7 11 V16 C9 18 15 18 17 16 V11"/></svg><a href="https://scholar.google.com/citations?user=fGWWeLwAAAAJ">Google Scholar</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="k" cx="12" cy="12" r="9"/><path class="k" d="M9 8 V16 M12 8 H14 A4 4 0 0 1 14 16 H12 Z"/></svg><a href="https://orcid.org/0000-0002-8765-604X">ORCID 0000-0002-8765-604X</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="k" d="M8 7 L3 12 L8 17 M16 7 L21 12 L16 17"/></svg><a href="https://github.com/vincenzo-scotti">GitHub</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="k" d="M4 4 H20 V20 H4 Z M8 10 V16 M8 7 V7.5 M12 16 V10 M12 12.5 C12 10 16 9.5 16 12.5 V16"/></svg><a href="https://www.linkedin.com/in/Vincenzo-Scotti">LinkedIn</a></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path class="k" d="M5 4 H15 L19 8 V20 H5 Z M8 11 H16 M8 14 H16 M8 17 H13"/></svg><a href="https://www.researchgate.net/profile/Vincenzo-Scotti-2">ResearchGate</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- LAYOUT-BOTTOM:START -->
+<footer class="site-footer on-ink">
+  <div class="wrap">
+    <p>&copy; <span id="year">2026</span> Vincenzo Scotti. Drawn in ink, Karlsruhe.</p>
+    <ul class="footer-links">
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- LAYOUT-BOTTOM:END -->
+</body>
+</html>

@@ -1,0 +1,12 @@
+# private / local only
+Curriculum_Vitae.zip
+.venv/
+.idea/
+__pycache__/
+# design skills: reinstall from skill-lock.json (would otherwise be publicly served by GitHub Pages)
+.claude/skills/
+.claude/settings.local.json
+.taste-skill/
+# local working notes, not part of the site
+CLAUDE.md
+skill-lock.json

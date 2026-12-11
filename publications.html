@@ -1,0 +1,1054 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Vincenzo Scotti</title>
+  <meta name="description" content="Full list of publications by Vincenzo Scotti: journal articles, conference papers, book chapters and preprints.">
+  <meta name="author" content="Vincenzo Scotti">
+  <meta property="og:title" content="Vincenzo Scotti — Postdoctoral researcher, KIT">
+  <meta property="og:description" content="Self-adaptive systems, software engineering and AI, natural language processing, deep learning.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/portrait.webp">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/seal.svg" type="image/svg+xml">
+  <script>(function(){var q=new URLSearchParams(location.search),p=q.get("palette"),s=p;if(p){try{localStorage.setItem("palette",p)}catch(e){}q.delete("palette");history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:"")+location.hash)}try{s=s||localStorage.getItem("palette")}catch(e){}if(s==="eva")document.documentElement.dataset.palette="eva"})()</script>
+  <script>try{if(sessionStorage.getItem("kinetic")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("k-in");sessionStorage.removeItem("kinetic")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Archivo:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<!-- LAYOUT-TOP:START -->
+<!-- Shared ink filter: roughens drawn outlines (never applied to text) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<div class="kinetic" aria-hidden="true"><div class="kinetic-panel"></div></div>
+<canvas class="scroll-lines" aria-hidden="true"></canvas>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="index.html"><span class="seal" aria-hidden="true">VS</span>Vincenzo Scotti</a>
+    <div class="nav-end">
+    <nav aria-label="Main">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+        <span class="visually-hidden">Menu</span>
+        <svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><path d="M2 3 H28 M2 11 H28 M2 19 H28" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="publications.html" aria-current="page">Publications</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="palette-toggle" type="button" aria-label="Switch to colour (EVA-01)" title="Switch to colour (EVA-01)">
+      <span class="flip" aria-hidden="true">
+        <svg class="face-colour" viewBox="0 0 32 32">
+          <path d="M16 4 A12 12 0 0 0 16 28 Z" fill="#5d2e8c"/>
+          <path d="M16 4 A12 12 0 0 1 28 16 L16 16 Z" fill="#7fcf3a"/>
+          <path d="M28 16 A12 12 0 0 1 16 28 L16 16 Z" fill="#f08a1c"/>
+          <circle class="k" cx="16" cy="16" r="12"/>
+        </svg>
+        <svg class="face-bw" viewBox="0 0 32 32">
+          <path d="M16 4 A12 12 0 0 0 16 28 Z" fill="#111"/>
+          <path d="M16 4 A12 12 0 0 1 16 28 Z" fill="#fff"/>
+          <circle class="k" cx="16" cy="16" r="12"/>
+        </svg>
+      </span>
+    </button>
+    </div>
+  </div>
+</header>
+<!-- LAYOUT-TOP:END -->
+
+<main id="main">
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap">
+      <h1 id="page-title" data-text="Publications">Publications</h1>
+      <p class="lead">Journal articles, conference papers, chapters and preprints, newest first. Titles link to the DOI or publisher page.</p>
+      <p class="muted">Also on <a href="https://scholar.google.com/citations?user=fGWWeLwAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0000-0002-8765-604X">ORCID</a>.</p>
+    </div>
+  </section>
+  <section aria-label="Publication list" style="padding-top:1rem">
+    <div class="wrap">
+<!-- PUBLICATIONS:START -->
+<div class="filter-rows">
+<div class="filter-row"><p class="filter-label letter" id="f-topic">Topic</p><div class="filters" role="group" aria-labelledby="f-topic">
+<button type="button" class="chip" aria-pressed="true" data-topic="all">All topics</button>
+<button type="button" class="chip" aria-pressed="false" data-topic="sas">Self-adaptive systems <span>8</span></button>
+<button type="button" class="chip" aria-pressed="false" data-topic="ai4se">AI4SE <span>9</span></button>
+<button type="button" class="chip" aria-pressed="false" data-topic="se4ai">SE4AI <span>11</span></button>
+<button type="button" class="chip" aria-pressed="false" data-topic="nlp">NLP <span>28</span></button>
+<button type="button" class="chip" aria-pressed="false" data-topic="dl">Deep learning <span>18</span></button>
+</div></div>
+<div class="filter-row"><p class="filter-label letter" id="f-type">Type</p><div class="filters" role="group" aria-labelledby="f-type">
+<button type="button" class="chip" aria-pressed="true" data-filter="all">All <span>57</span></button>
+<button type="button" class="chip" aria-pressed="false" data-filter="journal">Journal <span>9</span></button>
+<button type="button" class="chip" aria-pressed="false" data-filter="conference">Conference <span>31</span></button>
+<button type="button" class="chip" aria-pressed="false" data-filter="book">Edited book <span>1</span></button>
+<button type="button" class="chip" aria-pressed="false" data-filter="chapter">Book chapter <span>8</span></button>
+<button type="button" class="chip" aria-pressed="false" data-filter="thesis">Thesis <span>1</span></button>
+<button type="button" class="chip" aria-pressed="false" data-filter="preprint">Preprint <span>7</span></button>
+</div></div>
+</div>
+<p class="filter-empty" hidden>No papers match both filters.</p>
+<section class="year-group" aria-labelledby="y2027">
+<h2 class="year" id="y2027">2027</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="journal" data-topics="ai4se">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/S10664-026-10921-4" rel="noopener">Large language models in model-driven engineering: a systematic mapping study</a></p>
+  <p class="pub-authors">Weixing Zhang, Bowen Jiang, Yuhong Fu, Haowei Cheng, Maximilian Hummel, <strong class="me">Vincenzo Scotti</strong>, Nathan Hagel, Jialong Li, Georg Grossmann, Markus Stumptner, Regina Hebig, Daniel Strüber, and Anne Koziolek</p>
+  <p class="pub-venue">Empir. Softw. Eng., 2027</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/ese/ZhangJFCHSHLGSHSK27,
+  title = {Large language models in model-driven engineering: a systematic mapping study},
+  author = {Weixing Zhang and Bowen Jiang and Yuhong Fu and Haowei Cheng and Maximilian Hummel and Vincenzo Scotti and Nathan Hagel and Jialong Li and Georg Grossmann and Markus Stumptner and Regina Hebig and Daniel Str{\&quot;{u}}ber and Anne Koziolek},
+  journal = {Empir. Softw. Eng.},
+  volume = {32},
+  pages = {3},
+  year = {2027},
+  doi = {10.1007/S10664-026-10921-4},
+  url = {https://doi.org/10.1007/s10664-026-10921-4},
+}</pre></details>
+</li>
+<li class="pub" data-cat="journal" data-topics="nlp">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1016/j.autcon.2026.107335" rel="noopener">LLM-based processing of design inspection reports for measuring building design quality</a></p>
+  <p class="pub-authors">Hamada Elshaboury, Fulvio Re Cecconi, <strong class="me">Vincenzo Scotti</strong>, Luciano Baresi, and Enrico De Angelis</p>
+  <p class="pub-venue">Automation in Construction, 2027</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{ELSHABOURY2027107335,
+  title = {LLM-based processing of design inspection reports for measuring building design quality},
+  author = {Hamada Elshaboury and Fulvio {Re Cecconi} and Vincenzo Scotti and Luciano Baresi and Enrico {De Angelis}},
+  journal = {Automation in Construction},
+  volume = {193},
+  pages = {107335},
+  year = {2027},
+  doi = {https://doi.org/10.1016/j.autcon.2026.107335},
+  url = {https://www.sciencedirect.com/science/article/pii/S0926580526005765},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2026">
+<h2 class="year" id="y2026">2026</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="journal" data-topics="ai4se">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3788879" rel="noopener">A Research Roadmap for Augmenting Software Engineering Processes and Software Products with Generative AI</a></p>
+  <p class="pub-authors">Domenico Amalfitano, Andreas Metzger, Marco Autili, Tommaso Fulcini, Tobias Hey, Jan Keim, Patrizio Pelliccione, <strong class="me">Vincenzo Scotti</strong>, Anne Koziolek, Raffaela Mirandola, and Andreas Vogelsang</p>
+  <p class="pub-venue">ACM Trans. Softw. Eng. Methodol., 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/tosem/AmalfitanoMAFHKPSKMV26,
+  title = {A Research Roadmap for Augmenting Software Engineering Processes and Software Products with Generative {AI}},
+  author = {Domenico Amalfitano and Andreas Metzger and Marco Autili and Tommaso Fulcini and Tobias Hey and Jan Keim and Patrizio Pelliccione and Vincenzo Scotti and Anne Koziolek and Raffaela Mirandola and Andreas Vogelsang},
+  journal = {{ACM} Trans. Softw. Eng. Methodol.},
+  volume = {35},
+  pages = {263:1--263:52},
+  year = {2026},
+  doi = {10.1145/3788879},
+  url = {https://doi.org/10.1145/3788879},
+}</pre></details>
+</li>
+<li class="pub" data-cat="journal" data-topics="se4ai">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3832776" rel="noopener">A Road Map for Tamed Interactions with Large Language Models</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Jan Keim, Tobias Hey, Andreas Metzger, Anne Koziolek, and Raffaela Mirandola</p>
+  <p class="pub-venue">ACM Trans. Softw. Eng. Methodol., 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/tosem/ScottiKHMKM26,
+  title = {A Road Map for Tamed Interactions with Large Language Models},
+  author = {Vincenzo Scotti and Jan Keim and Tobias Hey and Andreas Metzger and Anne Koziolek and Raffaela Mirandola},
+  journal = {{ACM} Trans. Softw. Eng. Methodol.},
+  volume = {35},
+  pages = {279:1--279:40},
+  year = {2026},
+  doi = {10.1145/3832776},
+  url = {https://doi.org/10.1145/3832776},
+}</pre></details>
+</li>
+<li class="pub" data-cat="journal" data-topics="sas">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3846384" rel="noopener">Uncertainty Interaction in Software-Intensive Systems: A Community Roadmap</a></p>
+  <p class="pub-authors">Javier Cámara, Raffaela Mirandola, Kenji Tei, Nelly Bencomo, Matteo Camilli, Nicolás Cardozo, Ivana Dusparic, Fuyuki Ishikawa, Anne Koziolek, Livia Lestingi, Jialong Li, Marin Litoiu, Gabriel A. Moreno, Alessandro Vittorio Papadopoulos, Diego Perez-Palacin, Danilo Pianini, Ralf Reussner, Genaína Rodrigues, Patrizia Scandurra, <strong class="me">Vincenzo Scotti</strong>, Gabriel Tamura, Christos Tsigkanos, Karthik Vaidhyanathan, Gricel Vázquez, and Norha Villegas</p>
+  <p class="pub-venue">ACM Transactions on Autonomous and Adaptive Systems, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{orcid-233317729,
+  title = {Uncertainty Interaction in Software-Intensive Systems: A Community Roadmap},
+  author = {Cámara, Javier and Mirandola, Raffaela and Tei, Kenji and Bencomo, Nelly and Camilli, Matteo and Cardozo, Nicolás and Dusparic, Ivana and Ishikawa, Fuyuki and Koziolek, Anne and Lestingi, Livia and Li, Jialong and Litoiu, Marin and Moreno, Gabriel A. and Papadopoulos, Alessandro Vittorio and Perez-Palacin, Diego and Pianini, Danilo and Reussner, Ralf and Rodrigues, Genaína and Scandurra, Patrizia and Scotti, Vincenzo and Tamura, Gabriel and Tsigkanos, Christos and Vaidhyanathan, Karthik and Vázquez, Gricel and Villegas, Norha},
+  journal = {ACM Transactions on Autonomous and Adaptive Systems},
+  publisher = {Association for Computing Machinery (ACM)},
+  volume = {21},
+  pages = {1–34},
+  year = {2026},
+  doi = {10.1145/3846384},
+  url = {http://dx.doi.org/10.1145/3846384},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.4230/LIPIcs.ESEM.2026.88" rel="noopener">Local LLMs for End-To-End Testing in Practice: Lessons from a Smart City Web Application</a></p>
+  <p class="pub-authors">Fabio Moretti, Simone Ronzoni, Patrizia Scandurra, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026), 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{moretti_et_al:LIPIcs.ESEM.2026.88,
+  title = {{Local LLMs for End-To-End Testing in Practice: Lessons from a Smart City Web Application}},
+  author = {Moretti, Fabio and Ronzoni, Simone and Scandurra, Patrizia and Scotti, Vincenzo},
+  editor = {Feldt, Robert and Paasivaara, Maria and Mendez, Daniel and Wagner, Stefan and Bar\&#x27;{o}n, Marvin Mu\~{n}oz},
+  booktitle = {20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026)},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\&quot;u}r Informatik},
+  volume = {394},
+  pages = {88:1--88:21},
+  year = {2026},
+  doi = {10.4230/LIPIcs.ESEM.2026.88},
+  url = {https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.88},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/ICSA-C68850.2026.00019" rel="noopener">Rethinking the Architecture of an Operational Wildfire Simulator System: The Case of Propagator</a></p>
+  <p class="pub-authors">Mirko D&#x27;Andrea, Hina Shahid, <strong class="me">Vincenzo Scotti</strong>, Alessandro Burastero, Giuseppina Cappelluti, Martina De Sanctis, Amleto Di Salle, Diego Perez-Palacin, and Raffaela Mirandola</p>
+  <p class="pub-venue">23rd IEEE International Conference on Software Architecture, ICSA-C 2026 - Companion, Amsterdam, Netherlands, June 22-26, 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/icsa/DAndreaSSBCSSPM26,
+  title = {Rethinking the Architecture of an Operational Wildfire Simulator System: The Case of Propagator},
+  author = {Mirko D&#x27;Andrea and Hina Shahid and Vincenzo Scotti and Alessandro Burastero and Giuseppina Cappelluti and Martina {De Sanctis} and Amleto Di Salle and Diego Perez{-}Palacin and Raffaela Mirandola},
+  booktitle = {23rd {IEEE} International Conference on Software Architecture, {ICSA-C} 2026 - Companion, Amsterdam, Netherlands, June 22-26, 2026},
+  publisher = {{IEEE}},
+  pages = {63--70},
+  year = {2026},
+  doi = {10.1109/ICSA-C68850.2026.00019},
+  url = {https://doi.org/10.1109/ICSA-C68850.2026.00019},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="sas">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/978-3-032-40121-2_7" rel="noopener">Interpretable and Uncertainty-Aware by Construction Decisions with Fuzzy Theory</a></p>
+  <p class="pub-authors">Diego Perez-Palacin, <strong class="me">Vincenzo Scotti</strong>, Alireza Maleki, Vincenzo Grassi, and Raffaela Mirandola</p>
+  <p class="pub-venue">Leveraging Applications of Formal Methods, Verification and Validation. X-by-Construction Meets Intersymbolic AI - 13th International Symposium, ISoLA 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/isola/PerezPalacinSMGM26,
+  title = {Interpretable and Uncertainty-Aware by Construction Decisions with Fuzzy Theory},
+  author = {Diego Perez{-}Palacin and Vincenzo Scotti and Alireza Maleki and Vincenzo Grassi and Raffaela Mirandola},
+  editor = {Tiziana Margaria and Bernhard Steffen},
+  booktitle = {Leveraging Applications of Formal Methods, Verification and Validation. X-by-Construction Meets Intersymbolic {AI} - 13th International Symposium, ISoLA 2026, Kos, Greece, October 24-28, 2026, Proceedings, Part {IV}},
+  publisher = {Springer},
+  volume = {17144},
+  pages = {115--135},
+  year = {2026},
+  doi = {10.1007/978-3-032-40121-2\_7},
+  url = {https://doi.org/10.1007/978-3-032-40121-2\_7},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="sas se4ai">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/COMPSAC69091.2026.00317" rel="noopener">A Conceptual Model of Operationalizable Trustworthiness for Autonomous Systems</a></p>
+  <p class="pub-authors">Bálint Máté, Diego Perez-Palacin, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">50th IEEE Annual Computers, Software, and Applications Conference, COMPSAC 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/compsac/MatePSM26,
+  title = {A Conceptual Model of Operationalizable Trustworthiness for Autonomous Systems},
+  author = {B{\&#x27;{a}}lint M{\&#x27;{a}}t{\&#x27;{e}} and Diego Perez{-}Palacin and Vincenzo Scotti and Raffaela Mirandola},
+  editor = {Hossain Shahriar and Kazi Shafiul Alam and Hiroyuki Ohsaki and Stelvio Cimato and Miriam Capretz and Shamem Ahmed and Sheikh Iqbal Ahamed and AKM Jahangir Alam Majumder and Munirul Haque and Tomoki Yoshihisa and Alfredo Cuzzocrea and Michiharu Takemoto and Nazmus Sakib and Marwa Elsayed},
+  booktitle = {50th {IEEE} Annual Computers, Software, and Applications Conference, {COMPSAC} 2026, Madrid, Spain, July 7-10, 2026},
+  publisher = {{IEEE}},
+  pages = {2148--2154},
+  year = {2026},
+  doi = {10.1109/COMPSAC69091.2026.00317},
+  url = {https://doi.org/10.1109/COMPSAC69091.2026.00317},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="sas se4ai">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3843782.3844659" rel="noopener">Explaining LLM Adaptation Decisions in Self-Adaptive Systems via Faithful Input Attribution</a></p>
+  <p class="pub-authors">Balint Mate, <strong class="me">Vincenzo Scotti</strong>, Diego Perez-Palacin, and Raffaela Mirandola</p>
+  <p class="pub-venue">Proceedings of the 1st International Workshop on Trustworthy and Responsible AUtonomous SysTems, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{10.1145/3843782.3844659,
+  title = {Explaining LLM Adaptation Decisions in Self-Adaptive Systems via Faithful Input Attribution},
+  author = {Mate, Balint and Scotti, Vincenzo and Perez-Palacin, Diego and Mirandola, Raffaela},
+  booktitle = {Proceedings of the 1st International Workshop on Trustworthy and Responsible AUtonomous SysTems},
+  publisher = {Association for Computing Machinery},
+  pages = {54–61},
+  year = {2026},
+  doi = {10.1145/3843782.3844659},
+  url = {https://doi.org/10.1145/3843782.3844659},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3832783.3834596" rel="noopener">TraceGate: A Framework for Policy-Controlled Failure Evidence in LLM-Assisted Program Repair</a></p>
+  <p class="pub-authors">Nicolas Schuler, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{10.1145/3832783.3834596,
+  title = {TraceGate: A Framework for Policy-Controlled Failure Evidence in LLM-Assisted Program Repair},
+  author = {Schuler, Nicolas and Scotti, Vincenzo and Mirandola, Raffaela},
+  booktitle = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering},
+  publisher = {Association for Computing Machinery},
+  pages = {3369–3372},
+  year = {2026},
+  doi = {10.1145/3832783.3834596},
+  url = {https://doi.org/10.1145/3832783.3834596},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="sas">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/ACSOS69738.2026.00027" rel="noopener">Large Language Models for Self-Adaptive Systems: Feedback-Loop Integration and Agentic Adaptation</a></p>
+  <p class="pub-authors">Kerem Kara, Balint Mate, <strong class="me">Vincenzo Scotti</strong>, Diego Perez-Palacin, and Raffaela Mirandola</p>
+  <p class="pub-venue">2026 IEEE International Conference on Autonomic Computing and Self-Organizing Systems (ACSOS), 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{11760350,
+  title = {Large Language Models for Self-Adaptive Systems: Feedback-Loop Integration and Agentic Adaptation},
+  author = {Kara, Kerem and Mate, Balint and Scotti, Vincenzo and Perez-Palacin, Diego and Mirandola, Raffaela},
+  booktitle = {2026 IEEE International Conference on Autonomic Computing and Self-Organizing Systems (ACSOS)},
+  pages = {114-124},
+  year = {2026},
+  doi = {10.1109/ACSOS69738.2026.00027},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="sas">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/ACSOS-C70952.2026.00048" rel="noopener">S3Eval: A Three-Layer Pipeline for Automated Evaluation of PDDL-Encoded Attack Paths</a></p>
+  <p class="pub-authors">Lin Cui, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">2026 IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C), 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{cui2026s3eval,
+  title = {S3Eval: A Three-Layer Pipeline for Automated Evaluation of PDDL-Encoded Attack Paths},
+  author = {Cui, Lin and Scotti, Vincenzo and Mirandola, Raffaela},
+  booktitle = {2026 IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C)},
+  pages = {166-171},
+  year = {2026},
+  doi = {10.1109/ACSOS-C70952.2026.00048},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="se4ai">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title">On the Robustness of Large Language Models and Guardrails Against Cybersecurity Jailbreaks</p>
+  <p class="pub-authors">Matteo Civitillo, Mattia Vicenzotto, Xin Ye, Giovanni Quattrocchi, <strong class="me">Vincenzo Scotti</strong>, and Matteo Camilli</p>
+  <p class="pub-venue">37th IEEE International Symposium on Software Reliability Engineering, ISSRE 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{civitillo-etal-2026-robustness,
+  title = {On the Robustness of Large Language Models and Guardrails Against Cybersecurity Jailbreaks},
+  author = {Matteo Civitillo and Mattia Vicenzotto and Xin Ye and Giovanni Quattrocchi and Vincenzo Scotti and Matteo Camilli},
+  booktitle = {37th {IEEE} International Symposium on Software Reliability Engineering, {ISSRE} 2026, Limassol, Cyprus, October 20-23, 2026},
+  publisher = {{IEEE}},
+  pages = {654--665},
+  year = {2026},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title">TraceGate: Policy-Based Disclosure of Structured Crash Evidence for LLM-Assisted Debugging</p>
+  <p class="pub-authors">Nicolas Schuler, Balint Mate, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">37th IEEE International Symposium on Software Reliability Engineering, ISSRE 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{schuler-etal-2026-tracegate,
+  title = {TraceGate: Policy-Based Disclosure of Structured Crash Evidence for LLM-Assisted Debugging},
+  author = {Nicolas Schuler and Balint Mate and Vincenzo Scotti and Raffaela Mirandola},
+  booktitle = {37th {IEEE} International Symposium on Software Reliability Engineering, {ISSRE} 2026, Limassol, Cyprus, October 20-23, 2026},
+  publisher = {{IEEE}},
+  pages = {107--118},
+  year = {2026},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title">Towards Automatic Generation of Component Diagrams</p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Alberto Tagliaferro, Marco Dermartino, Matteo Camilli, and Raffaela Mirandola</p>
+  <p class="pub-venue">Product-Focused Software Process Improvement - 27th International Conference, PROFES 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{scotti-etal-2026-towards,
+  title = {Towards Automatic Generation of Component Diagrams},
+  author = {Vincenzo Scotti and Alberto Tagliaferro and Marco Dermartino and Matteo Camilli and Raffaela Mirandola},
+  booktitle = {Product-Focused Software Process Improvement - 27th International Conference, {PROFES} 2026, Karlskrona, Sweden, November 30-December 2, 2026, Proceedings},
+  publisher = {Springer},
+  pages = {1--8},
+  year = {2026},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="dl">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title">Leaky Distilled Monte Carlo for Efficient Uncertainty Quantification</p>
+  <p class="pub-authors">Alireza Maleki, Diego Perez-Palacin, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2026, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{maleki-etal-2026-leaky,
+  title = {Leaky Distilled Monte Carlo for Efficient Uncertainty Quantification},
+  author = {Alireza Maleki and Diego Perez{-}Palacin and Vincenzo Scotti and Raffaela Mirandola},
+  booktitle = {Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of {ECML} {PKDD} 2026, Naples, Italy, September 7-11, 2026},
+  publisher = {Springer},
+  pages = {1--16},
+  year = {2026},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp dl">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title"><a href="https://doi.org/10.1016/B978-0-443-33592-1.00001-2" rel="noopener">Resource-efficient use of large language models</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Challenges and Applications of Generative Large Language Models, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@incollection{SCOTTI2026153,
+  title = {8 - Resource-efficient use of large language models},
+  author = {Vincenzo Scotti},
+  editor = {Anitha S. Pillai and Roberto Tedesco and Vincenzo Scotti},
+  booktitle = {Challenges and Applications of Generative Large Language Models},
+  publisher = {Morgan Kaufmann},
+  pages = {153-176},
+  year = {2026},
+  doi = {https://doi.org/10.1016/B978-0-443-33592-1.00001-2},
+  url = {https://www.sciencedirect.com/science/article/pii/B9780443335921000012},
+}</pre></details>
+</li>
+<li class="pub" data-cat="book" data-topics="nlp dl">
+  <span class="pub-tag">Edited book</span>
+  <p class="pub-title"><a href="https://books.google.de/books?id=oaE7EQAAQBAJ" rel="noopener">Challenges and Applications of Generative Large Language Models</a></p>
+  <p class="pub-authors">A.S. Pillai, R. Tedesco, and <strong class="me">V. Scotti</strong></p>
+  <p class="pub-venue">Morgan Kaufmann, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@book{pillai2026challenges,
+  title = {Challenges and Applications of Generative Large Language Models},
+  author = {Pillai, A.S. and Tedesco, R. and Scotti, V.},
+  publisher = {Morgan Kaufmann},
+  year = {2026},
+  url = {https://books.google.de/books?id=oaE7EQAAQBAJ},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="se4ai nlp">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://doi.org/10.48550/ARXIV.2601.08477" rel="noopener">Do You Understand How I Feel?: Towards Verified Empathy in Therapy Chatbots</a></p>
+  <p class="pub-authors">Francesco Dettori, Matteo Forasassi, Lorenzo Veronese, Livia Lestingi, <strong class="me">Vincenzo Scotti</strong>, and Matteo G. Rossi</p>
+  <p class="pub-venue">arXiv preprint, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/corr/abs-2601-08477,
+  title = {Do You Understand How {I} Feel?: Towards Verified Empathy in Therapy Chatbots},
+  author = {Francesco Dettori and Matteo Forasassi and Lorenzo Veronese and Livia Lestingi and Vincenzo Scotti and Matteo G. Rossi},
+  journal = {CoRR},
+  volume = {abs/2601.08477},
+  year = {2026},
+  doi = {10.48550/ARXIV.2601.08477},
+  url = {https://doi.org/10.48550/arXiv.2601.08477},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="se4ai">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://doi.org/10.48550/ARXIV.2603.15087" rel="noopener">Beyond Monolithic Models: Symbolic Seams for Composable Neuro-Symbolic Architectures</a></p>
+  <p class="pub-authors">Nicolas Schuler, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">arXiv preprint, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/corr/abs-2603-15087,
+  title = {Beyond Monolithic Models: Symbolic Seams for Composable Neuro-Symbolic Architectures},
+  author = {Nicolas Schuler and Vincenzo Scotti and Raffaela Mirandola},
+  journal = {CoRR},
+  volume = {abs/2603.15087},
+  year = {2026},
+  doi = {10.48550/ARXIV.2603.15087},
+  url = {https://doi.org/10.48550/arXiv.2603.15087},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="nlp dl">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://doi.org/10.48550/ARXIV.2603.22321" rel="noopener">From Instructions to Assistance: a Dataset Aligning Instruction Manuals with Assembly Videos for Evaluating Multimodal LLMs</a></p>
+  <p class="pub-authors">Federico Toschi, Nicolò Brunello, Andrea Sassella, <strong class="me">Vincenzo Scotti</strong>, and Mark James Carman</p>
+  <p class="pub-venue">arXiv preprint, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/corr/abs-2603-22321,
+  title = {From Instructions to Assistance: a Dataset Aligning Instruction Manuals with Assembly Videos for Evaluating Multimodal LLMs},
+  author = {Federico Toschi and Nicol{\`{o}} Brunello and Andrea Sassella and Vincenzo Scotti and Mark James Carman},
+  journal = {CoRR},
+  volume = {abs/2603.22321},
+  year = {2026},
+  doi = {10.48550/ARXIV.2603.22321},
+  url = {https://doi.org/10.48550/arXiv.2603.22321},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="sas">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://arxiv.org/abs/2610.03383" rel="noopener">CVE2AP: Automated Generation of PDDL-Encoded Attack Paths via Large Language Models</a></p>
+  <p class="pub-authors">Lin Cui, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">arXiv preprint, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@misc{cui2026cve2apautomatedgenerationpddlencoded,
+  title = {CVE2AP: Automated Generation of PDDL-Encoded Attack Paths via Large Language Models},
+  author = {Lin Cui and Vincenzo Scotti and Raffaela Mirandola},
+  year = {2026},
+  url = {https://arxiv.org/abs/2610.03383},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="se4ai dl">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://doi.org/10.2139/ssrn.7129255" rel="noopener">Metric-Guided Attribution Fusion in Explainable Federated Learning: An Empirical Evaluation</a></p>
+  <p class="pub-authors">Nicolas Schuler, Matteo Camilli, <strong class="me">Vincenzo Scotti</strong>, and Raffaela Mirandola</p>
+  <p class="pub-venue">Elsevier BV, 2026</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@misc{orcid-220938690,
+  title = {Metric-Guided Attribution Fusion in Explainable Federated Learning: An Empirical Evaluation},
+  author = {Schuler, Nicolas and Camilli, Matteo and Scotti, Vincenzo and Mirandola, Raffaela},
+  publisher = {Elsevier BV},
+  year = {2026},
+  doi = {10.2139/ssrn.7129255},
+  url = {http://dx.doi.org/10.2139/ssrn.7129255},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2025">
+<h2 class="year" id="y2025">2025</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="journal" data-topics="se4ai">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/TSE.2025.3607625" rel="noopener">How Toxic Can You Get? Search-based Toxicity Testing for Large Language Models</a></p>
+  <p class="pub-authors">Simone Corbo, Luca Bancale, Valeria De Gennaro, Livia Lestingi, <strong class="me">Vincenzo Scotti</strong>, and Matteo Camilli</p>
+  <p class="pub-venue">IEEE Transactions on Software Engineering, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{11206319,
+  title = {How Toxic Can You Get? Search-based Toxicity Testing for Large Language Models},
+  author = {Corbo, Simone and Bancale, Luca and Gennaro, Valeria De and Lestingi, Livia and Scotti, Vincenzo and Camilli, Matteo},
+  journal = {IEEE Transactions on Software Engineering},
+  pages = {1-16},
+  year = {2025},
+  doi = {10.1109/TSE.2025.3607625},
+}</pre></details>
+</li>
+<li class="pub" data-cat="journal" data-topics="nlp dl">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1016/j.procs.2025.07.129" rel="noopener">Exploring Language Model Self-Improvement through Domain-Independent Gameplay in Text Environments</a></p>
+  <p class="pub-authors">Matteo Forasassi, Francesco Maberino, Nicolò Brunello, <strong class="me">Vincenzo Scotti</strong>, and Mark James Carman</p>
+  <p class="pub-venue">Procedia Computer Science, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{FORASASSI2025177,
+  title = {Exploring Language Model Self-Improvement through Domain-Independent Gameplay in Text Environments},
+  author = {Matteo Forasassi and Francesco Maberino and Nicolò Brunello and Vincenzo Scotti and Mark James Carman},
+  journal = {Procedia Computer Science},
+  volume = {264},
+  pages = {177-188},
+  year = {2025},
+  doi = {https://doi.org/10.1016/j.procs.2025.07.129},
+  url = {https://www.sciencedirect.com/science/article/pii/S1877050925021799},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="dl">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://aclanthology.org/2025.icnlsp-1.35/" rel="noopener">L1RA: Dynamic Rank Assignment in LoRA Fine-Tuning</a></p>
+  <p class="pub-authors">Raul Singh, Nicolò Brunello, <strong class="me">Vincenzo Scotti</strong>, and Mark Carman</p>
+  <p class="pub-venue">Proceedings of the 8th International Conference on Natural Language and Speech Processing (ICNLSP-2025), 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{singh-etal-2025-l1ra,
+  title = {{L}1{RA}: Dynamic Rank Assignment in {L}o{RA} Fine-Tuning},
+  author = {Singh, Raul and Brunello, Nicol{\`o} and Scotti, Vincenzo and Carman, Mark},
+  editor = {Abbas, Mourad and Yousef, Tariq and Galke, Lukas},
+  booktitle = {Proceedings of the 8th International Conference on Natural Language and Speech Processing (ICNLSP-2025)},
+  publisher = {Association for Computational Linguistics},
+  pages = {360--373},
+  year = {2025},
+  url = {https://aclanthology.org/2025.icnlsp-1.35/},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.35490/EC3.2025.337" rel="noopener">LLM-based Processing of Design Inspection Reports as a Measure of Building Design Quality</a></p>
+  <p class="pub-authors">Hamada Elshaboury, Fulvio Re Cecconi, <strong class="me">Vincenzo Scotti</strong>, Luciano Baresi, and Enrico De Angelis</p>
+  <p class="pub-venue">Proceedings of the 2025 European Conference on Computing in Construction, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{EC32025_337,
+  title = {LLM-based Processing of Design Inspection Reports as a Measure of Building Design Quality},
+  author = {Hamada Elshaboury and Fulvio Re Cecconi and Vincenzo Scotti and Luciano Baresi and Enrico De Angelis},
+  booktitle = {Proceedings of the 2025 European Conference on Computing in Construction},
+  publisher = {European Council on Computing in Construction},
+  volume = {6},
+  year = {2025},
+  doi = {10.35490/EC3.2025.337},
+  url = {https://ec-3.org/publications/conference/paper/?id=EC32025_337},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.5445/IR/1000181618" rel="noopener">Towards Automated Knowledge Management in the Software Life Cycle</a></p>
+  <p class="pub-authors">Jan Keim, Tobias Hey, <strong class="me">Vincenzo Scotti</strong>, Raffaela Mirandola, and Anne Koziolek</p>
+  <p class="pub-venue">2030 Software Engineering - 2025, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{inproceedings,
+  title = {Towards Automated Knowledge Management in the Software Life Cycle},
+  author = {Keim, Jan and Hey, Tobias and Scotti, Vincenzo and Mirandola, Raffaela and Koziolek, Anne},
+  booktitle = {2030 Software Engineering - 2025},
+  pages = {1--11},
+  year = {2025},
+  doi = {10.5445/IR/1000181618},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="se4ai">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.5445/IR/1000181619" rel="noopener">Taming Large Language Models via Scripted Interactions</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Jan Keim, Tobias Hey, Anne Koziolek, and Raffaela Mirandola</p>
+  <p class="pub-venue">2030 Software Engineering - 2025, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{inproceedings,
+  title = {Taming Large Language Models via Scripted Interactions},
+  author = {Scotti, Vincenzo and Keim, Jan and Hey, Tobias and Koziolek, Anne and Mirandola, Raffaela},
+  booktitle = {2030 Software Engineering - 2025},
+  pages = {1--12},
+  year = {2025},
+  doi = {10.5445/IR/1000181619},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="sas">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/ACSOS66086.2025.00022" rel="noopener">Antifragility via Online Learning and Monitoring: An IoT Case Study</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Diego Perez-Palacin, Valerio Brauzi, Vincenzo Grassi, and Raffaela Mirandola</p>
+  <p class="pub-venue">IEEE International Conference on Autonomic Computing and Self-Organizing Systems, ACSOS 2025, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/acsos/ScottiPBGM25,
+  title = {Antifragility via Online Learning and Monitoring: An IoT Case Study},
+  author = {Vincenzo Scotti and Diego Perez{-}Palacin and Valerio Brauzi and Vincenzo Grassi and Raffaela Mirandola},
+  booktitle = {{IEEE} International Conference on Autonomic Computing and Self-Organizing Systems, {ACSOS} 2025, Tokyo, Japan, September 29 - Oct. 3, 2025},
+  publisher = {{IEEE}},
+  pages = {54--63},
+  year = {2025},
+  doi = {10.1109/ACSOS66086.2025.00022},
+  url = {https://doi.org/10.1109/ACSOS66086.2025.00022},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="ai4se se4ai">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/ASEW67777.2025.00047" rel="noopener">Explainability in Automated Cross-Domain Model-Driven Brake System Development</a></p>
+  <p class="pub-authors">Nathan Hagel, Johannes Mäkelburg, Claus Hammann, Thomas Weber, Thomas Alexander Völk, Francesco P. Urbano, Patrick Grycz, Katharina Bause, Minakshi Kaushik, <strong class="me">Vincenzo Scotti</strong>, Akhila Bairy, Maike Schwammberger, Maribel Acosta, Albert Albers, Anne Koziolek, and Tobias Düser</p>
+  <p class="pub-venue">2025 40th IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW), 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{11334549,
+  title = {Explainability in Automated Cross-Domain Model-Driven Brake System Development},
+  author = {Hagel, Nathan and Mäkelburg, Johannes and Hammann, Claus and Weber, Thomas and Völk, Thomas Alexander and Urbano, Francesco P. and Grycz, Patrick and Bause, Katharina and Kaushik, Minakshi and Scotti, Vincenzo and Bairy, Akhila and Schwammberger, Maike and Acosta, Maribel and Albers, Albert and Koziolek, Anne and Düser, Tobias},
+  booktitle = {2025 40th IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW)},
+  pages = {204-211},
+  year = {2025},
+  doi = {10.1109/ASEW67777.2025.00047},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="dl">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://doi.org/10.48550/ARXIV.2507.13858" rel="noopener">InTraVisTo: Inside Transformer Visualisation Tool</a></p>
+  <p class="pub-authors">Nicolò Brunello, Davide Rigamonti, Andrea Sassella, <strong class="me">Vincenzo Scotti</strong>, and Mark James Carman</p>
+  <p class="pub-venue">arXiv preprint, 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/corr/abs-2507-13858,
+  title = {InTraVisTo: Inside Transformer Visualisation Tool},
+  author = {Nicol{\`{o}} Brunello and Davide Rigamonti and Andrea Sassella and Vincenzo Scotti and Mark James Carman},
+  journal = {CoRR},
+  volume = {abs/2507.13858},
+  year = {2025},
+  doi = {10.48550/ARXIV.2507.13858},
+  url = {https://doi.org/10.48550/arXiv.2507.13858},
+}</pre></details>
+</li>
+<li class="pub" data-cat="preprint" data-topics="se4ai dl">
+  <span class="pub-tag">Preprint</span>
+  <p class="pub-title"><a href="https://doi.org/10.5445/IR/1000184717" rel="noopener">Bridging Explanations and Logics: Opportunities for Multimodal Language Models</a></p>
+  <p class="pub-authors">Nicolas Sebastian Schuler, <strong class="me">Vincenzo Scotti</strong>, Matteo Camilli, and Raffaela Mirandola</p>
+  <p class="pub-venue">Karlsruher Institut für Technologie (KIT), 2025</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@misc{orcid-195457353,
+  title = {Bridging Explanations and Logics: Opportunities for Multimodal Language Models},
+  author = {Schuler, Nicolas Sebastian and Scotti, Vincenzo and Camilli, Matteo and Mirandola, Raffaela},
+  publisher = {Karlsruher Institut für Technologie (KIT)},
+  year = {2025},
+  doi = {10.5445/IR/1000184717},
+  url = {https://publikationen.bibliothek.kit.edu/1000184717},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2024">
+<h2 class="year" id="y2024">2024</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="journal" data-topics="nlp">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/S10772-024-10147-Z" rel="noopener">Def2Vec: you shall know a word by its definition</a></p>
+  <p class="pub-authors">Irene Morazzoni, <strong class="me">Vincenzo Scotti</strong>, and Roberto Tedesco</p>
+  <p class="pub-venue">Int. J. Speech Technol., 2024</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{DBLP:journals/ijst/MorazzoniST24,
+  title = {Def2Vec: you shall know a word by its definition},
+  author = {Irene Morazzoni and Vincenzo Scotti and Roberto Tedesco},
+  journal = {Int. J. Speech Technol.},
+  volume = {27},
+  pages = {887--899},
+  year = {2024},
+  doi = {10.1007/S10772-024-10147-Z},
+  url = {https://doi.org/10.1007/s10772-024-10147-z},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/978-3-031-70371-3_26" rel="noopener">LLM Support for Real-Time Technical Assistance</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong> and Mark James Carman</p>
+  <p class="pub-venue">Machine Learning and Knowledge Discovery in Databases. Research Track and Demo Track - European Conference, ECML PKDD 2024, 2024</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/pkdd/ScottiC24,
+  title = {{LLM} Support for Real-Time Technical Assistance},
+  author = {Vincenzo Scotti and Mark James Carman},
+  editor = {Albert Bifet and Povilas Daniusis and Jesse Davis and Tomas Krilavicius and Meelis Kull and Eirini Ntoutsi and Kai Puolam{\&quot;{a}}ki and Indre Zliobaite},
+  booktitle = {Machine Learning and Knowledge Discovery in Databases. Research Track and Demo Track - European Conference, {ECML} {PKDD} 2024, Vilnius, Lithuania, September 9-13, 2024, Proceedings, Part {VIII}},
+  publisher = {Springer},
+  volume = {14948},
+  pages = {388--393},
+  year = {2024},
+  doi = {10.1007/978-3-031-70371-3\_26},
+  url = {https://doi.org/10.1007/978-3-031-70371-3\_26},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="dl">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/978-3-032-25311-8_5" rel="noopener">Towards Parallelising Pre-trained Transformers</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong> and Mark James Carman</p>
+  <p class="pub-venue">Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2024, 2024</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/pkdd/ScottiC24a,
+  title = {Towards Parallelising Pre-trained Transformers},
+  author = {Vincenzo Scotti and Mark James Carman},
+  editor = {Mattia Cerrato and Danguole Kalinauskaite and Mantas Lukosevicius and Mykola Pechenizkiy and Kristina Sutiene},
+  booktitle = {Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of {ECML} {PKDD} 2024, Vilnius, Lithuania, September 9-13, 2024, Revised Selected Papers, Part {III}},
+  publisher = {Springer},
+  volume = {2560},
+  pages = {60--66},
+  year = {2024},
+  doi = {10.1007/978-3-032-25311-8\_5},
+  url = {https://doi.org/10.1007/978-3-032-25311-8\_5},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.35490/EC3.2024.248" rel="noopener">NLP-based Data-Enrichment for Building Management</a></p>
+  <p class="pub-authors">Hamada Elshaboury, Fulvio Re Cecconi, Enrico De Angelis, Luciano Baresi, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Proceedings of the 2024 European Conference on Computing in Construction, 2024</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{elshaboury-etal-2024-nlp,
+  title = {NLP-based Data-Enrichment for Building Management},
+  author = {Hamada Elshaboury and Fulvio Re Cecconi and Enrico De Angelis and Luciano Baresi and Vincenzo Scotti},
+  booktitle = {Proceedings of the 2024 European Conference on Computing in Construction},
+  publisher = {European Council on Computing in Construction},
+  volume = {5},
+  year = {2024},
+  doi = {10.35490/EC3.2024.248},
+  url = {https://ec-3.org/publications/conference/paper/?id=EC32024_248},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://aclanthology.org/2024.icnlsp-1.47" rel="noopener">Medical Information Extraction with Large Language Models</a></p>
+  <p class="pub-authors">Raffaello Fornasiere, Nicolò Brunello, <strong class="me">Vincenzo Scotti</strong>, and Mark Carman</p>
+  <p class="pub-venue">Proceedings of the 7th International Conference on Natural Language and Speech Processing (ICNLSP 2024), 2024</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{fornasiere-etal-2024-medical,
+  title = {Medical Information Extraction with Large Language Models},
+  author = {Fornasiere, Raffaello and Brunello, Nicol{\`o} and Scotti, Vincenzo and Carman, Mark},
+  editor = {Abbas, Mourad and Freihat, Abed Alhakim},
+  booktitle = {Proceedings of the 7th International Conference on Natural Language and Speech Processing (ICNLSP 2024)},
+  publisher = {Association for Computational Linguistics},
+  pages = {456--466},
+  year = {2024},
+  url = {https://aclanthology.org/2024.icnlsp-1.47},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2023">
+<h2 class="year" id="y2023">2023</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="journal" data-topics="nlp dl">
+  <span class="pub-tag">Journal</span>
+  <p class="pub-title"><a href="https://doi.org/10.1145/3604281" rel="noopener">A Primer on Seq2Seq Models for Generative Chatbots</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Licia Sbattella, and Roberto Tedesco</p>
+  <p class="pub-venue">ACM Comput. Surv., 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@article{scotti-etal-2023-primer,
+  title = {A Primer on Seq2Seq Models for Generative Chatbots},
+  author = {Scotti, Vincenzo and Sbattella, Licia and Tedesco, Roberto},
+  journal = {ACM Comput. Surv.},
+  publisher = {Association for Computing Machinery},
+  volume = {56},
+  year = {2023},
+  doi = {10.1145/3604281},
+  url = {https://doi.org/10.1145/3604281},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp dl">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://ceur-ws.org/Vol-3473/paper37.pdf" rel="noopener">Vitali at ACTI - Transformer-based Conspiracy Theory Identification</a></p>
+  <p class="pub-authors">Michael Vitali, <strong class="me">Vincenzo Scotti</strong>, and Mark James Carman</p>
+  <p class="pub-venue">Proceedings of the Eighth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian. Final Workshop (EVALITA 2023), 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/evalita/Vitali0C23,
+  title = {Vitali at {ACTI} - Transformer-based Conspiracy Theory Identification},
+  author = {Michael Vitali and Vincenzo Scotti and Mark James Carman},
+  editor = {Mirko Lai and Stefano Menini and Marco Polignano and Valentina Russo and Rachele Sprugnoli and Giulia Venturi},
+  booktitle = {Proceedings of the Eighth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian. Final Workshop {(EVALITA} 2023), Parma, Italy, September 7th-8th, 2023},
+  publisher = {CEUR-WS.org},
+  volume = {3473},
+  year = {2023},
+  url = {https://ceur-ws.org/Vol-3473/paper37.pdf},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://aclanthology.org/2023.icnlsp-1.21" rel="noopener">Def2Vec: Extensible Word Embeddings from Dictionary Definitions</a></p>
+  <p class="pub-authors">Irene Morazzoni, <strong class="me">Vincenzo Scotti</strong>, and Roberto Tedesco</p>
+  <p class="pub-venue">Proceedings of the 6th International Conference on Natural Language and Speech Processing (ICNLSP 2023), 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{DBLP:conf/icnlsp/Morazzoni0T23,
+  title = {Def2Vec: Extensible Word Embeddings from Dictionary Definitions},
+  author = {Irene Morazzoni and Vincenzo Scotti and Roberto Tedesco},
+  editor = {Mourad Abbas and Abed Alhakim Freihat},
+  booktitle = {Proceedings of the 6th International Conference on Natural Language and Speech Processing {(ICNLSP} 2023), Virtual Event, 16-17 December 2023},
+  publisher = {Association for Computational Linguistics},
+  pages = {212--222},
+  year = {2023},
+  url = {https://aclanthology.org/2023.icnlsp-1.21},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp dl">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/978-3-031-11035-1_1" rel="noopener">ITAcotron 2: The Power of Transfer Learning in Expressive TTS Synthesis</a></p>
+  <p class="pub-authors">Anna Favaro, Licia Sbattella, Roberto Tedesco, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Analysis and Application of Natural Language and Speech Processing, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{favaro-etal-2023-itacotron,
+  title = {ITAcotron 2: The Power of Transfer Learning in Expressive TTS Synthesis},
+  author = {Favaro, Anna and Sbattella, Licia and Tedesco, Roberto and Scotti, Vincenzo},
+  editor = {Abbas, Mourad},
+  booktitle = {Analysis and Application of Natural Language and Speech Processing},
+  publisher = {Springer International Publishing},
+  pages = {1--20},
+  year = {2023},
+  doi = {10.1007/978-3-031-11035-1_1},
+  url = {https://doi.org/10.1007/978-3-031-11035-1_1},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/978-3-031-11035-1_10" rel="noopener">Static Fuzzy Bag-of-Words: Exploring Static Universe Matrices for Sentence Embeddings</a></p>
+  <p class="pub-authors">Matteo Muffo, Roberto Tedesco, Licia Sbattella, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Analysis and Application of Natural Language and Speech Processing, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{muffo-etal-2023-static,
+  title = {Static Fuzzy Bag-of-Words: Exploring Static Universe Matrices for Sentence Embeddings},
+  author = {Muffo, Matteo and Tedesco, Roberto and Sbattella, Licia and Scotti, Vincenzo},
+  editor = {Abbas, Mourad},
+  booktitle = {Analysis and Application of Natural Language and Speech Processing},
+  publisher = {Springer International Publishing},
+  pages = {191--211},
+  year = {2023},
+  doi = {10.1007/978-3-031-11035-1_10},
+  url = {https://doi.org/10.1007/978-3-031-11035-1_10},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp dl">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title"><a href="https://doi.org/10.1201/9781003296126-5" rel="noopener">Unsupervised Hierarchical Model for Deep Empathetic Conversational Agents</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Machine Learning and Deep Learning in Natural Language Processing, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{scotti-2023-unsupervised,
+  title = {Unsupervised Hierarchical Model for Deep Empathetic Conversational Agents},
+  author = {Scotti, Vincenzo},
+  editor = {Pillai, Anitha S. and Tedesco, Roberto},
+  booktitle = {Machine Learning and Deep Learning in Natural Language Processing},
+  publisher = {CRC Press},
+  pages = {53--73},
+  year = {2023},
+  doi = {10.1201/9781003296126-5},
+  url = {https://doi.org/10.1201/9781003296126-5},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp dl">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title"><a href="https://doi.org/10.1201/9781003296126-7" rel="noopener">EMOTRON: An Expressive Text-to-Speech</a></p>
+  <p class="pub-authors">Cristian Regna, Licia Sbattella, <strong class="me">Vincenzo Scotti</strong>, Alexander Sukhov, and Roberto Tedesco</p>
+  <p class="pub-venue">Machine Learning and Deep Learning in Natural Language Processing, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{regna-etal-2023-emotron,
+  title = {{EMOTRON}: An Expressive Text-to-Speech},
+  author = {Regna, Cristian and Sbattella, Licia and Scotti, Vincenzo and Sukhov, Alexander and Tedesco, Roberto},
+  editor = {Pillai, Anitha S. and Tedesco, Roberto},
+  booktitle = {Machine Learning and Deep Learning in Natural Language Processing},
+  publisher = {CRC Press},
+  pages = {77--94},
+  year = {2023},
+  doi = {10.1201/9781003296126-7},
+  url = {https://doi.org/10.1201/9781003296126-7},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title"><a href="https://doi.org/10.1201/9781003296126-13" rel="noopener">An Analysis of Features for Machine Learning Approaches to Parkinson&#x27;s Disease Detection</a></p>
+  <p class="pub-authors">Claudio Ferrante, Bindu Menon, Anitha S. Pillai, Licia Sbattella, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Machine Learning and Deep Learning in Natural Language Processing, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{ferrante-etal-2023-analysis,
+  title = {An Analysis of Features for Machine Learning Approaches to Parkinson&#x27;s Disease Detection},
+  author = {Ferrante, Claudio and Menon, Bindu and Pillai, Anitha S. and Sbattella, Licia and Scotti, Vincenzo},
+  editor = {Pillai, Anitha S. and Tedesco, Roberto},
+  booktitle = {Machine Learning and Deep Learning in Natural Language Processing},
+  publisher = {CRC Press},
+  pages = {169--183},
+  year = {2023},
+  doi = {10.1201/9781003296126-13},
+  url = {https://doi.org/10.1201/9781003296126-13},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp dl">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title">Cross-Lingual Transferability of Voice Analysis Models: a Parkinson&#x27;s Disease Case Study</p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong> and Claudio Ferrante</p>
+  <p class="pub-venue">Studi AISV – Vol. 11 (2023): Spoken language in the medical field, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{inbook,
+  title = {Cross-Lingual Transferability of Voice Analysis Models: a Parkinson&#x27;s Disease Case Study},
+  author = {Scotti, Vincenzo and Ferrante, Claudio},
+  editor = {Gili Fivela, Barbara and D&#x27;Apolito, Sonia and Pagliaro, Anna Chiara and Sallustio, Vincenzo and Fiorella, Maria Luisa and Siniscalchi, Marco},
+  booktitle = {Studi AISV -- Vol. 11 (2023): Spoken language in the medical field},
+  pages = {1--21},
+  year = {2023},
+}</pre></details>
+</li>
+<li class="pub" data-cat="chapter" data-topics="nlp">
+  <span class="pub-tag">Book chapter</span>
+  <p class="pub-title">On the Role of Dialogue Context in Predicting Speaking Style</p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong> and Roberto Tedesco</p>
+  <p class="pub-venue">Studi AISV – Vol. 11 (2023): Spoken language in the medical field, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inbook{inbook,
+  title = {On the Role of Dialogue Context in Predicting Speaking Style},
+  author = {Scotti, Vincenzo and Tedesco, Roberto},
+  editor = {Gili Fivela, Barbara and D&#x27;Apolito, Sonia and Pagliaro, Anna Chiara and Sallustio, Vincenzo and Fiorella, Maria Luisa and Siniscalchi, Marco},
+  booktitle = {Studi AISV -- Vol. 11 (2023): Spoken language in the medical field},
+  pages = {1--18},
+  year = {2023},
+}</pre></details>
+</li>
+<li class="pub" data-cat="thesis" data-topics="nlp">
+  <span class="pub-tag">Thesis</span>
+  <p class="pub-title"><a href="http://hdl.handle.net/10589/202713" rel="noopener">Generative Empathetic Data-Driven Conversational Agents for Mental Healthcare</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Polytechnic University of Milan, Italy, 2023</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@phdthesis{scotti-2023-generative,
+  title = {Generative Empathetic Data-Driven Conversational Agents for Mental Healthcare},
+  author = {Vincenzo Scotti},
+  year = {2023},
+  url = {http://hdl.handle.net/10589/202713},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2022">
+<h2 class="year" id="y2022">2022</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="conference" data-topics="ai4se nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title">Detecting Security Patches in Java Projects Using NLP Technology</p>
+  <p class="pub-authors">Andrea Stefanoni, Sarunas Girdzijauskas, Christina Jenkins, Zekarias T. Kefato, Licia Sbattella, <strong class="me">Vincenzo Scotti</strong>, and Emil Wåreus</p>
+  <p class="pub-venue">5th International Conference on Natural Language and Speech Processing, ICNLSP 2022, 2022</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{stefanoni-etal-2022-detecting,
+  title = {Detecting Security Patches in Java Projects Using {NLP} Technology},
+  author = {Andrea Stefanoni and Sarunas Girdzijauskas and Christina Jenkins and Zekarias T. Kefato and Licia Sbattella and Vincenzo Scotti and Emil W{\aa}reus},
+  editor = {Mourad Abbas and Abed Alhakim Freihat},
+  booktitle = {5th International Conference on Natural Language and Speech Processing, {ICNLSP} 2022, Trento, Italy, December 16-17, 2022},
+  publisher = {Association for Computational Linguistics},
+  pages = {50--56},
+  year = {2022},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2021">
+<h2 class="year" id="y2021">2021</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1109/BigComp51126.2021.00080" rel="noopener">A Modular Data-Driven Architecture for Empathetic Conversational Agents</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Roberto Tedesco, and Licia Sbattella</p>
+  <p class="pub-venue">IEEE International Conference on Big Data and Smart Computing, BigComp 2021, 2021</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{scotti-etal-2021-modular,
+  title = {{A Modular Data-Driven Architecture for Empathetic Conversational Agents}},
+  author = {Vincenzo Scotti and Roberto Tedesco and Licia Sbattella},
+  editor = {Herwig Unger and Jinho Kim and U Kang and Chakchai So{-}In and Junping Du and Walid Saad and Young{-}guk Ha and Christian Wagner and Julien Bourgeois and Chanboon Sathitwiriyawong and Hyuk{-}Yoon Kwon and Carson K. Leung},
+  booktitle = {{IEEE} International Conference on Big Data and Smart Computing, BigComp 2021, Jeju Island, South Korea, January 17-20, 2021},
+  publisher = {{IEEE}},
+  pages = {365--368},
+  year = {2021},
+  doi = {10.1109/BigComp51126.2021.00080},
+  url = {https://ieeexplore.ieee.org/document/9373265},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="http://ceur-ws.org/Vol-2994/paper57.pdf" rel="noopener">Improving Work Life Conditions via Portable Knowledge-Driven Recommender System (Discussion Paper)</a></p>
+  <p class="pub-authors">Maurizio Atzori, Alessandro Barenghi, Sara Comai, Mariagrazia Fugini, Diego Marcia, Gerardo Pelosi, Manuela Sanguinetti, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Proceedings of the 29th Italian Symposium on Advanced Database Systems, SEBD 2021, 2021</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{atzori-etal-2021-improving,
+  title = {Improving Work Life Conditions via Portable Knowledge-Driven Recommender System (Discussion Paper)},
+  author = {Maurizio Atzori and Alessandro Barenghi and Sara Comai and Mariagrazia Fugini and Diego Marcia and Gerardo Pelosi and Manuela Sanguinetti and Vincenzo Scotti},
+  editor = {Sergio Greco and Maurizio Lenzerini and Elio Masciari and Andrea Tagarelli},
+  booktitle = {Proceedings of the 29th Italian Symposium on Advanced Database Systems, {SEBD} 2021, Pizzo Calabro (VV), Italy, September 5-9, 2021},
+  publisher = {CEUR-WS.org},
+  volume = {2994},
+  pages = {498--505},
+  year = {2021},
+  url = {http://ceur-ws.org/Vol-2994/paper57.pdf},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp dl">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://aclanthology.org/2021.icnlsp-1.10" rel="noopener">ITAcotron 2: Transfering English Speech Synthesis Architectures and Speech Features to Italian</a></p>
+  <p class="pub-authors">Anna Favaro, Licia Sbattella, Roberto Tedesco, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Proceedings of The Fourth International Conference on Natural Language and Speech Processing (ICNLSP 2021), 2021</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{favaro-etal-2021-itacotron,
+  title = {{ITA}cotron 2: Transfering {E}nglish Speech Synthesis Architectures and Speech Features to {I}talian},
+  author = {Favaro, Anna and Sbattella, Licia and Tedesco, Roberto and Scotti, Vincenzo},
+  booktitle = {Proceedings of The Fourth International Conference on Natural Language and Speech Processing (ICNLSP 2021)},
+  publisher = {Association for Computational Linguistics},
+  pages = {83--88},
+  year = {2021},
+  url = {https://aclanthology.org/2021.icnlsp-1.10},
+}</pre></details>
+</li>
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://aclanthology.org/2021.icnlsp-1.9" rel="noopener">Static Fuzzy Bag-of-Words: a Lightweight and Fast Sentence Embedding Algorithm</a></p>
+  <p class="pub-authors">Matteo Muffo, Roberto Tedesco, Licia Sbattella, and <strong class="me">Vincenzo Scotti</strong></p>
+  <p class="pub-venue">Proceedings of The Fourth International Conference on Natural Language and Speech Processing (ICNLSP 2021), 2021</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{muffo-etal-2021-static,
+  title = {Static Fuzzy Bag-of-Words: a Lightweight and Fast Sentence Embedding Algorithm},
+  author = {Muffo, Matteo and Tedesco, Roberto and Sbattella, Licia and Scotti, Vincenzo},
+  booktitle = {Proceedings of The Fourth International Conference on Natural Language and Speech Processing (ICNLSP 2021)},
+  publisher = {Association for Computational Linguistics},
+  pages = {73--82},
+  year = {2021},
+  url = {https://aclanthology.org/2021.icnlsp-1.9},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2020">
+<h2 class="year" id="y2020">2020</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="conference" data-topics="nlp dl">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.1007/978-3-030-68790-8_10" rel="noopener">Combining Deep and Unsupervised Features for Multilingual Speech Emotion Recognition</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Federico Galati, Licia Sbattella, and Roberto Tedesco</p>
+  <p class="pub-venue">Pattern Recognition. ICPR International Workshops and Challenges - Virtual Event, January 10-15, 2021, Proceedings, Part II, 2020</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{scotti-etal-2020-combining,
+  title = {{Combining Deep and Unsupervised Features for Multilingual Speech Emotion Recognition}},
+  author = {Vincenzo Scotti and Federico Galati and Licia Sbattella and Roberto Tedesco},
+  editor = {Alberto Del Bimbo and Rita Cucchiara and Stan Sclaroff and Giovanni Maria Farinella and Tao Mei and Marco Bertini and Hugo Jair Escalante and Roberto Vezzani},
+  booktitle = {Pattern Recognition. {ICPR} International Workshops and Challenges - Virtual Event, January 10-15, 2021, Proceedings, Part {II}},
+  publisher = {Springer},
+  volume = {12662},
+  pages = {114--128},
+  year = {2020},
+  doi = {10.1007/978-3-030-68790-8\_10},
+  url = {https://link.springer.com/chapter/10.1007\%2F978-3-030-68790-8_10},
+}</pre></details>
+</li>
+</ol>
+</section>
+<section class="year-group" aria-labelledby="y2019">
+<h2 class="year" id="y2019">2019</h2>
+<ol class="pub-list">
+<li class="pub" data-cat="conference" data-topics="nlp">
+  <span class="pub-tag">Conference</span>
+  <p class="pub-title"><a href="https://doi.org/10.5121/csit.2019.91309" rel="noopener">SFERAnet: Automatic Generation of Football Highlights</a></p>
+  <p class="pub-authors"><strong class="me">Vincenzo Scotti</strong>, Licia Sbattella, and Roberto Tedesco</p>
+  <p class="pub-venue">6th International Conference on Computer Science, Engineering and Information Technology (CSEIT-2019), 2019</p>
+  <details class="pub-bib"><summary>BibTeX</summary><pre>@inproceedings{scotti-etal-2019-sferanet,
+  title = {{SFERAnet: Automatic Generation of Football Highlights}},
+  author = {Vincenzo Scotti and Licia Sbattella and Roberto Tedesco},
+  booktitle = {6th International Conference on Computer Science, Engineering and Information Technology (CSEIT-2019)},
+  publisher = {AIRCC},
+  pages = {101--116},
+  year = {2019},
+  doi = {10.5121/csit.2019.91309},
+  url = {https://doi.org/10.5121/csit.2019.91309},
+}</pre></details>
+</li>
+</ol>
+</section>
+<!-- PUBLICATIONS:END -->
+    </div>
+  </section>
+</main>
+
+<!-- LAYOUT-BOTTOM:START -->
+<footer class="site-footer on-ink">
+  <div class="wrap">
+    <p>&copy; <span id="year">2026</span> Vincenzo Scotti. Drawn in ink, Karlsruhe.</p>
+    <ul class="footer-links">
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- LAYOUT-BOTTOM:END -->
+</body>
+</html>
