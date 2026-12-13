@@ -839,3 +839,61 @@ html[data-palette="eva"] .section-head::before {
   .pub-title { font-size: 1rem; }
   .year-group { padding-block: 1.4rem; }
 }
+
+/* --------------------------------------------------------------------------
+   Hero drawing: idle motion and click animations
+   -------------------------------------------------------------------------- */
+.art-hit {
+  position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h);
+  transform: translate(-50%, -50%); z-index: 2;
+  background: transparent; border: 0; padding: 0; cursor: pointer; border-radius: 40%;
+}
+.hero-art #planet, .hero-art .twinkle, .hero-art .drift, .hero-art .birds,
+.hero-art .wisp, .hero-art .ripples, .hero-art .shutter, .hero-art #cup {
+  transform-box: fill-box; transform-origin: center;
+}
+.hero-art .wisp { transform-origin: 50% 100%; }
+.hero-art .wisp.puff { opacity: 0; }
+.hero-art .shutter-l { transform-origin: 100% 50%; }   /* hinges on the window side */
+.hero-art .shutter-r { transform-origin: 0% 50%; }
+.hero-art #cup { transform-origin: 50% 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* idle, after the drawing has drawn itself */
+  .hero-art #planet { animation: planet-sway 9s ease-in-out 3s infinite alternate; }
+  .hero-art .twinkle { animation: twinkle 2.6s ease-in-out calc(3s + var(--tw)) infinite; }
+  .hero-art .drift { animation: drift 14s ease-in-out 3s infinite alternate; }
+  .hero-art .birds { animation: flap 0.7s ease-in-out 3s infinite alternate; }
+  .hero-art .wisp:not(.puff) { animation: waver 3.2s ease-in-out calc(3s + var(--wd)) infinite alternate; }
+  .hero-art .ripples { animation: shimmer 5s ease-in-out 3s infinite alternate; }
+
+  /* on click */
+  .hero-art #planet.spin { animation: planet-spin 1.7s cubic-bezier(.25,.8,.3,1); }
+  .hero-art #steam.stir .wisp { animation: steam-rise 2.2s ease-out var(--wd) both; }
+  .hero-art #cup.stir { animation: cup-wobble 0.6s ease-in-out 2; }
+  .hero-art .shutter.swing { animation: shutter-swing 1.5s cubic-bezier(.3,.7,.4,1); }
+}
+@media (prefers-reduced-motion: reduce) { .art-hit { display: none; } }
+
+@keyframes planet-sway { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+@keyframes planet-spin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes twinkle { 0%, 100% { transform: scale(1); } 50% { transform: scale(0.5) rotate(20deg); } }
+@keyframes drift { from { transform: translateX(-12px); } to { transform: translateX(12px); } }
+@keyframes flap { from { transform: scaleY(1) translateY(0); } to { transform: scaleY(0.45) translateY(-2px); } }
+@keyframes waver { from { transform: skewX(-7deg); } to { transform: skewX(7deg); } }
+@keyframes shimmer { from { transform: translateX(-5px); } to { transform: translateX(5px); } }
+@keyframes steam-rise {
+  0% { opacity: 0; transform: translateY(10px) scale(0.8); }
+  15% { opacity: 1; }
+  55% { opacity: 1; transform: translate(-3px, -14px) skewX(10deg) scale(1.1); }
+  100% { opacity: 0; transform: translate(2px, -34px) skewX(-8deg) scale(1.25); }
+}
+@keyframes cup-wobble { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes shutter-swing {
+  0% { transform: scaleX(1); }
+  40% { transform: scaleX(0.12); }
+  75% { transform: scaleX(1.06); }
+  100% { transform: scaleX(1); }
+}
+/* idle motion pauses while the hero is off screen (the drawing is filtered, repaints cost) */
+.hero-art.offscreen * { animation-play-state: paused !important; }

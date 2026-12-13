@@ -44,6 +44,7 @@ raw('<g clip-path="url(#window-view)">')
 raw('<rect class="t1 fill-in" style="--d:.45" x="80" y="20" width="440" height="250" mask="url(#sky-fade)"/>')
 
 g(.7)  # planet
+raw('<g id="planet">')                      # CSS: slow sway, spin on click
 raw('<g transform="rotate(-18 190 118)">')
 ink("M134 118 A56 12 0 0 1 246 118")
 shape("M162 118 A28 28 0 1 1 218 118 A28 28 0 1 1 162 118 Z", "pap")
@@ -51,16 +52,23 @@ fill("M190 90 A28 28 0 0 1 190 146 A16 28 0 0 0 190 90 Z", "t3")
 ink("M134 118 A56 12 0 0 0 246 118", "k", ' style="stroke-width:6"')
 ink("M138 118 A52 10 0 0 0 242 118", "w")
 raw('</g>')
-for cx, cy, s in ((362, 92, 9), (262, 66, 6), (440, 138, 6), (130, 196, 5), (300, 120, 4)):
+raw('</g>')
+for i, (cx, cy, s) in enumerate(((362, 92, 9), (262, 66, 6), (440, 138, 6), (130, 196, 5), (300, 120, 4))):
+    raw(f'<g class="twinkle" style="--tw:{i * 0.55:.2f}s">')
     fill(sparkle(cx, cy, s), "blk")
+    raw('</g>')
 eg()
 
 g(.9)  # cloud and birds
+raw('<g class="drift">')
 fill("M330 192 q-8 -18 14 -22 q4 -16 24 -12 q12 -14 30 -4 q20 -4 22 14 q14 4 8 18 Z", "blk")
 ink("M330 192 q-8 -18 14 -22 q4 -16 24 -12 q12 -14 30 -4 q20 -4 22 14 q14 4 8 18 Z", "k2")
 ink("M348 182 q4 -9 11 -5 q5 5 -2 7 M380 178 q6 -11 15 -5 q5 6 -4 9 M404 186 q4 -7 9 -3", "w")
 ink("M296 198 H456", "k2")
+raw('</g>')
+raw('<g class="birds">')
 ink("M236 150 q6 -6 12 0 q6 -6 12 0 M270 168 q4 -4 8 0 q4 -4 8 0", "k2")
+raw('</g>')
 eg()
 
 g(.4)  # Gran Sasso
@@ -115,8 +123,10 @@ g(1.2)  # lake
 shape("M80 434 Q300 424 520 434 V500 H80 Z", "pap")
 fill("M318 440 Q420 433 520 440 L520 452 Q420 446 318 452 Z", "t2")
 fill("M80 440 Q190 432 300 438 L300 448 Q190 444 80 450 Z", "t1")
+raw('<g class="ripples">')
 ink("M112 462 h40 M196 470 h60 M408 462 h50 M420 478 h40 M150 484 h30 M276 484 h30 M472 470 h30", "k2")
 ink("M100 474 h30 M220 480 h26 M440 486 h40", "g")
+raw('</g>')
 eg()
 
 g(1.4)  # torii, black with a white inline
@@ -152,12 +162,14 @@ ink("M292 28 H308", "k2")
 eg()
 
 g(.15)  # shutters: black, white slats
-for x0 in (12, 538):
+for x0, side in ((12, "l"), (538, "r")):
+    raw(f'<g class="shutter shutter-{side}" id="shutter-{side}">')   # hinge on the window side
     fill(f"M{x0} 222 H{x0+50} V490 H{x0} Z", "blk")
     ink(f"M{x0} 222 H{x0+50} V490 H{x0} Z")
     ink(f"M{x0+6} 228 H{x0+44} V484 H{x0+6} Z", "w")
     slats = " ".join(f"M{x0+10} {y} L{x0+40} {y+5}" for y in range(240, 478, 12))
     ink(slats, "w")
+    raw('</g>')
 eg()
 
 
@@ -169,6 +181,7 @@ fill("M30 508 H572 L566 522 H36 Z", "t2")
 eg()
 
 g(1.5)  # coffee
+raw('<g id="cup">')
 shape("M86 488 A38 6 0 1 1 162 488 A38 6 0 1 1 86 488 Z", "pap")
 fill("M96 490 A28 3 0 0 0 152 490 L150 492 A26 3 0 0 1 98 492 Z", "t2")
 shape("M98 446 H150 Q150 482 124 486 Q98 482 98 446 Z", "pap")
@@ -176,9 +189,15 @@ fill("M136 448 H150 Q150 480 126 486 Q142 474 136 448 Z", "t2")
 fill("M100 447 A24 3.5 0 0 0 148 447 A24 3.5 0 0 0 100 447 Z", "blk")
 ink("M150 456 q16 0 14 13 q-2 11 -16 9", "k", ' style="stroke-width:4"')
 ink("M104 462 q20 6 42 0", "k2")
+raw('</g>')
 eg()
 g(1.85)
-ink("M114 438 q-9 -10 0 -20 q9 -10 0 -20 M130 440 q-9 -10 0 -18 q9 -10 0 -18", "k2")
+raw('<g id="steam">')
+raw('<g class="wisp" style="--wd:0s">'); ink("M114 438 q-9 -10 0 -20 q9 -10 0 -20", "k2"); raw('</g>')
+raw('<g class="wisp" style="--wd:.35s">'); ink("M130 440 q-9 -10 0 -18 q9 -10 0 -18", "k2"); raw('</g>')
+raw('<g class="wisp puff" style="--wd:.2s">'); ink("M122 440 q-7 -8 0 -16 q7 -8 0 -16", "k2"); raw('</g>')
+raw('<g class="wisp puff" style="--wd:.55s">'); ink("M138 441 q-6 -7 0 -14 q6 -7 0 -14", "k2"); raw('</g>')
+raw('</g>')
 eg()
 
 g(1.6)  # books, a manga volume on top

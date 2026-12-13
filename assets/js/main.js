@@ -224,6 +224,27 @@
     });
   }
 
+  /* ---- Hero drawing: click targets (planet spins, coffee steams, shutters swing) */
+  document.querySelectorAll(".art-hit").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (calm) return;
+      const anim = btn.dataset.anim;
+      const targets = btn.dataset.target.split(" ").map((id) => document.getElementById(id)).filter(Boolean);
+      targets.forEach((t) => {
+        t.classList.remove(anim);
+        void t.getBBox();                 // restart if clicked again
+        t.classList.add(anim);
+      });
+      clearTimeout(btn._t);
+      btn._t = setTimeout(() => targets.forEach((t) => t.classList.remove(anim)), Number(btn.dataset.ms) || 1500);
+    });
+  });
+
+  const art = document.querySelector(".hero-art");
+  if (art && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => art.classList.toggle("offscreen", !e.isIntersecting)).observe(art);
+  }
+
   /* ---- Publication filters: topic x type, topic also from ?topic= -------- */
   const typeChips = document.querySelectorAll(".chip[data-filter]");
   const topicChips = document.querySelectorAll(".chip[data-topic]");

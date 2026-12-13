@@ -10,3 +10,5 @@ __pycache__/
 # local working notes, not part of the site
 CLAUDE.md
 skill-lock.json
+# design explorations (font specimens etc.), local only
+explorations/
